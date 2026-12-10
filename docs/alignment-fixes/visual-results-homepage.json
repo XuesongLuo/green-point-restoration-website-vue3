@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-09T12:41:36.669Z",
+  "reference": "original HTML plus user-approved alignment CSS",
+  "browser": "159.0.8154.6",
+  "dpr": 1,
+  "gpu": "disabled",
+  "externalEmbeds": "blank network response and white screenshot mask in test only; dimensions and src checked separately",
+  "results": [
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        3113
+      ],
+      "migrated": [
+        1440,
+        3113
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3184
+      ],
+      "migrated": [
+        1280,
+        3184
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        4551
+      ],
+      "migrated": [
+        768,
+        4551
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        6309
+      ],
+      "migrated": [
+        390,
+        6309
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        6415
+      ],
+      "migrated": [
+        375,
+        6415
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 1100,
+        "height": 900
+      },
+      "original": [
+        1100,
+        3787
+      ],
+      "migrated": [
+        1100,
+        3787
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 721,
+        "height": 900
+      },
+      "original": [
+        721,
+        4568
+      ],
+      "migrated": [
+        721,
+        4568
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,385 @@
+{
+  "reference": "original HTML plus user-approved alignment CSS",
+  "browser": "159.0.8154.6",
+  "dpr": 1,
+  "results": [
+    {
+      "page": "homepage",
+      "width": 479,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 480,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 481,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 639,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 640,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 641,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 719,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 720,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 721,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 767,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 768,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 769,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 899,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 900,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 901,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 959,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 960,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 961,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 999,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 1000,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 1001,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 1023,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 1024,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 1025,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 1179,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 1180,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "homepage",
+      "width": 1181,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 479,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 480,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 481,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 639,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 640,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 641,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 719,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 720,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 721,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 767,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 768,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 769,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 899,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 900,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 901,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 959,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 960,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 961,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 999,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 1000,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 1001,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 1023,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 1024,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 1025,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 1179,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 1180,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    },
+    {
+      "page": "contact",
+      "width": 1181,
+      "originalOverflow": false,
+      "migratedOverflow": false,
+      "differences": []
+    }
+  ]
+}

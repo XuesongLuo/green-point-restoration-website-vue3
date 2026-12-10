@@ -1,0 +1,26 @@
+[
+  {
+    "route": "contact",
+    "documentGeometryUnchanged": true,
+    "border": "rgb(42, 56, 144)",
+    "shadow": "rgba(42, 56, 144, 0.18) 0px 0px 0px 2px"
+  },
+  {
+    "route": "request-service",
+    "documentGeometryUnchanged": true,
+    "border": "rgb(42, 56, 144)",
+    "shadow": "rgba(42, 56, 144, 0.18) 0px 0px 0px 2px"
+  },
+  {
+    "route": "request-service-step2",
+    "documentGeometryUnchanged": true,
+    "border": "rgb(42, 56, 144)",
+    "shadow": "rgba(42, 56, 144, 0.18) 0px 0px 0px 2px"
+  },
+  {
+    "route": "homepage",
+    "documentGeometryUnchanged": true,
+    "border": "rgb(191, 219, 254)",
+    "shadow": "rgba(191, 219, 254, 0.3) 0px 0px 0px 2px"
+  }
+]

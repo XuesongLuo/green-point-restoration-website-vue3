@@ -1,0 +1,86 @@
+/* Approved alignment corrections; original migration styles stay unchanged. */
+@media (min-width: 641px) {
+  #reviews .review-meta {
+    margin-top: auto;
+  }
+}
+
+/* The 60% grid still has two columns above the original tablet breakpoint. */
+@media (min-width: 1025px) and (max-width: 1179px) {
+  #reviews .reviews-grid .review-card:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+/* Balance the actual 120px logo with an equally wide right-hand column. */
+@media (min-width: 721px) {
+  .page-contact .contact-callout {
+    grid-template-columns: 120px minmax(0, 1fr) 120px;
+  }
+
+  .page-contact .callout-spacer {
+    width: 120px;
+  }
+}
+
+/* About: reserve the badge's overhang before the text column starts. */
+.values-code .value-block {
+  --value-badge-size: 110px;
+  column-gap: calc(var(--value-badge-size) / 2 + 18px);
+}
+
+.values-code .value-body {
+  min-width: 0;
+}
+
+.values-code .value-letter-badge {
+  width: var(--value-badge-size);
+  height: var(--value-badge-size);
+  right: calc(var(--value-badge-size) / -2);
+}
+
+.values-code .value-letter-badge p {
+  width: 100%;
+  height: 100%;
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .values-code .value-block {
+    --value-badge-size: 105px;
+  }
+}
+
+/* On phones, keep the badge in normal flow and hide only the photograph. */
+@media (max-width: 768px) {
+  .values-code .value-block {
+    --value-badge-size: 80px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding-top: 20px;
+  }
+
+  .values-code .value-media {
+    display: block;
+    width: var(--value-badge-size);
+    height: var(--value-badge-size);
+    max-width: none;
+    aspect-ratio: auto;
+    justify-self: center;
+  }
+
+  .values-code .value-media img {
+    display: none;
+  }
+
+  .values-code .value-letter-badge {
+    position: static;
+    transform: none;
+  }
+
+  .values-code .value-body h3 {
+    margin-top: 0;
+  }
+}

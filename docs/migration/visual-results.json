@@ -1,0 +1,945 @@
+{
+  "date": "2026-12-09T12:08:45.402Z",
+  "browser": "159.0.8154.6",
+  "dpr": 1,
+  "gpu": "disabled",
+  "externalEmbeds": "blank network response and white screenshot mask in test only; dimensions and src checked separately",
+  "results": [
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        3117
+      ],
+      "migrated": [
+        1440,
+        3117
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3188
+      ],
+      "migrated": [
+        1280,
+        3188
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        4555
+      ],
+      "migrated": [
+        768,
+        4555
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        6309
+      ],
+      "migrated": [
+        390,
+        6309
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        6415
+      ],
+      "migrated": [
+        375,
+        6415
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        3509
+      ],
+      "migrated": [
+        1440,
+        3509
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3508
+      ],
+      "migrated": [
+        1280,
+        3508
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        7167
+      ],
+      "migrated": [
+        768,
+        7167
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        6541
+      ],
+      "migrated": [
+        390,
+        6541
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        6551
+      ],
+      "migrated": [
+        375,
+        6551
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        3509
+      ],
+      "migrated": [
+        1440,
+        3509
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3508
+      ],
+      "migrated": [
+        1280,
+        3508
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        7249
+      ],
+      "migrated": [
+        768,
+        7249
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        6682
+      ],
+      "migrated": [
+        390,
+        6682
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        6663
+      ],
+      "migrated": [
+        375,
+        6663
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        3559
+      ],
+      "migrated": [
+        1440,
+        3559
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3536
+      ],
+      "migrated": [
+        1280,
+        3536
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        7277
+      ],
+      "migrated": [
+        768,
+        7277
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        6818
+      ],
+      "migrated": [
+        390,
+        6818
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        6748
+      ],
+      "migrated": [
+        375,
+        6748
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        3543
+      ],
+      "migrated": [
+        1440,
+        3543
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3496
+      ],
+      "migrated": [
+        1280,
+        3496
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        7201
+      ],
+      "migrated": [
+        768,
+        7201
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        6686
+      ],
+      "migrated": [
+        390,
+        6686
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        6820
+      ],
+      "migrated": [
+        375,
+        6820
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        3420
+      ],
+      "migrated": [
+        1440,
+        3420
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3406
+      ],
+      "migrated": [
+        1280,
+        3406
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        3970
+      ],
+      "migrated": [
+        768,
+        3970
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        5192
+      ],
+      "migrated": [
+        390,
+        5192
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        5331
+      ],
+      "migrated": [
+        375,
+        5331
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        2254
+      ],
+      "migrated": [
+        1440,
+        2254
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        2350
+      ],
+      "migrated": [
+        1280,
+        2350
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        2589
+      ],
+      "migrated": [
+        768,
+        2589
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        4171
+      ],
+      "migrated": [
+        390,
+        4171
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        4296
+      ],
+      "migrated": [
+        375,
+        4296
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        2983
+      ],
+      "migrated": [
+        1440,
+        2983
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3022
+      ],
+      "migrated": [
+        1280,
+        3022
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        4050
+      ],
+      "migrated": [
+        768,
+        4050
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        5119
+      ],
+      "migrated": [
+        390,
+        5119
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        5246
+      ],
+      "migrated": [
+        375,
+        5246
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        1553
+      ],
+      "migrated": [
+        1440,
+        1553
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        1576
+      ],
+      "migrated": [
+        1280,
+        1576
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        1854
+      ],
+      "migrated": [
+        768,
+        1854
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        2526
+      ],
+      "migrated": [
+        390,
+        2526
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        2568
+      ],
+      "migrated": [
+        375,
+        2568
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        1226
+      ],
+      "migrated": [
+        1440,
+        1226
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        1249
+      ],
+      "migrated": [
+        1280,
+        1249
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        1347
+      ],
+      "migrated": [
+        768,
+        1347
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        1781
+      ],
+      "migrated": [
+        390,
+        1781
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        1781
+      ],
+      "migrated": [
+        375,
+        1781
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        1741
+      ],
+      "migrated": [
+        1440,
+        1741
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        1763
+      ],
+      "migrated": [
+        1280,
+        1763
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        2264
+      ],
+      "migrated": [
+        768,
+        2264
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        2841
+      ],
+      "migrated": [
+        390,
+        2841
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        2833
+      ],
+      "migrated": [
+        375,
+        2833
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    }
+  ],
+  "errors": []
+}

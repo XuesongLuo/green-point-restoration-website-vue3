@@ -1,0 +1,29 @@
+{
+  "standaloneInstall": "retained; PowerShell uses fnm first",
+  "projectTypecheck": "passed",
+  "projectBuild": "passed",
+  "defaultVersion": "24.20.0",
+  "checkedAt": "2026-12-09T20:25:09.5650897+08:00",
+  "installed": [
+    "22.24.0",
+    "24.20.0"
+  ],
+  "manager": "fnm 1.39.0",
+  "checks": [
+    {
+      "version": "v22.24.0",
+      "command": "C:\\Users\\xuesongl\\AppData\\Local\\fnm_multishells\\42580_1796819108462\\node.exe",
+      "location": "temporary Node 22 project"
+    },
+    {
+      "version": "v24.20.0",
+      "command": "C:\\Users\\xuesongl\\AppData\\Local\\fnm_multishells\\42580_1796819108462\\node.exe",
+      "location": "GreenPointRestoration-Web"
+    },
+    {
+      "version": "v24.20.0",
+      "command": "C:\\Users\\xuesongl\\AppData\\Local\\fnm_multishells\\42580_1796819108462\\node.exe",
+      "location": "GreenPointRestoration-Web/app"
+    }
+  ]
+}

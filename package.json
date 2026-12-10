@@ -1,0 +1,39 @@
+{
+  "name": "green-point-restoration-web",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck",
+    "test": "playwright test",
+    "test:visual:baseline": "node scripts/visual-check.mjs --baseline --approved-fixes --color-theme --board-up-nav",
+    "test:visual": "node scripts/visual-check.mjs --approved-fixes --color-theme --board-up-nav",
+    "test:breakpoints": "node scripts/check-breakpoints.mjs --approved-fixes --color-theme --board-up-nav",
+    "reference": "node scripts/serve-legacy.mjs",
+    "test:board-up:mail": "node scripts/test-board-up-mail.mjs"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.5",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pixelmatch": "^5.2.6",
+    "@types/pngjs": "^6.0.5",
+    "pixelmatch": "^8.0.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.4.1"
+  }
+}

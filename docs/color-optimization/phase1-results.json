@@ -1,0 +1,103 @@
+{
+  "browser": "159.0.8154.6",
+  "results": [
+    {
+      "width": 1440,
+      "geometryUnchanged": true,
+      "links": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "geometryUnchanged": true,
+      "links": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "geometryUnchanged": true,
+      "links": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "opacity": "1"
+        }
+      ]
+    }
+  ],
+  "contrastFloorAgainstWhiteImage": [
+    {
+      "name": "hero",
+      "rgb": [
+        10,
+        18,
+        42
+      ],
+      "alpha": 0.64,
+      "brightestComposite": [
+        98.2,
+        103.32,
+        118.67999999999999
+      ],
+      "whiteTextContrast": 5.616077792577402
+    },
+    {
+      "name": "service overlay",
+      "rgb": [
+        7,
+        14,
+        30
+      ],
+      "alpha": 0.65,
+      "brightestComposite": [
+        93.8,
+        98.35,
+        108.75
+      ],
+      "whiteTextContrast": 6.080301078732256
+    }
+  ]
+}

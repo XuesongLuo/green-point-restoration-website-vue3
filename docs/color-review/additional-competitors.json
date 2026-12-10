@@ -1,0 +1,338 @@
+[
+  {
+    "name": "restoration1",
+    "title": "Largest Independent Restoration Company | Restoration 1",
+    "url": "https://www.restoration1.com/",
+    "colors": [
+      {
+        "text": "HomeMarker",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "All ServicesMarker",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "About UsMarker",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Our PartnersMarker",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Commercial LossMarker",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Own A FranchiseMarker",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Our Locations",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Contact Us",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "When disaster hits, you'll want America's largest indep",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Water Damage Cleanup",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "LEARN MORE",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Fire Damage Restoration",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "LEARN MORE",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Mold Damage Restoration",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "LEARN MORE",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "More Services",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "VIEW ALL SERVICES",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Restoration Services",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Residential",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgb(233, 242, 245)"
+      },
+      {
+        "text": "Commercial",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(31, 65, 94)"
+      },
+      {
+        "text": "Find A Location",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Find A Location",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Find A Location",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "See local offers",
+        "color": "rgb(15, 32, 49)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Restoration Company You Can Trust",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Partnering With Local PlumbersTap into our water damage",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "LEARN MORE",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Strengthening Relationships With Insurance AgentsUnlock",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "LEARN MORE",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Restoring Peace of Mind for Property ManagersEnhance yo",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "LEARN MORE",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Why Should Restoration 1 Be Your One Choice?",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "We’re Focused on the Whole Problem",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "We’re Committed to Our Communities",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "We’re Stronger Together and Get The Job Done Right",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "VIEW ALL REVIEWS",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "FIND YOUR LOCAL R1",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "START MY OWN FRANCHISE",
+        "color": "rgb(10, 28, 47)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Home",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Contact Us",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Locations",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Water Damage",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Fire Damage",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Mold Remediation",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Other Services",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Careers",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Testimonials",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Franchise Opportunities",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Our Mission And Promise",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "FAQs",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "R1 In The News",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Blog",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Plumbers",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Property Managers",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Insurance Agents",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "National Accounts",
+        "color": "rgb(160, 183, 203)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Contact Us",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Facebook",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "LinkedIn",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Privacy Policy",
+        "color": "rgb(5, 55, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Sitemap",
+        "color": "rgb(5, 55, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ]
+  },
+  {
+    "name": "pauldavis",
+    "title": "403 Forbidden",
+    "url": "https://socal.pauldavis.com/",
+    "colors": [
+      {
+        "text": "403 Forbidden",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ]
+  },
+  {
+    "name": "servicemaster-www",
+    "title": "403 Forbidden",
+    "url": "https://www.servicemasterrestore.com/",
+    "colors": [
+      {
+        "text": "403 Forbidden",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,204 @@
+/* 只针对 Testimonials 页面，避免影响其他页面 */
+.page-testimonials {
+    background: var(--bg);
+}
+
+/* 主体整体间距 */
+.testimonials-main {
+    padding: 0 0 40px;
+}
+
+
+/* 面包屑导航（仿 Rainbow 顶部那一条） */
+.page-breadcrumbs {
+    padding: 8px 16px 8px;   /* 和 hero 一样的左右 16px，对齐 */
+    font-size: 14px;
+}
+
+.breadcrumbs-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+}
+
+/* 链接样式 */
+.breadcrumbs-inner a {
+    color: var(--brand-red);          /* 用你现在的主题红 */
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.breadcrumbs-inner a:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/* 分隔符 › */
+.crumb-separator {
+    color: var(--muted);
+    padding: 0 2px;
+    margin:0 10px;
+}
+
+/* 当前页 */
+.breadcrumbs-inner .current {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* 顶部标题区域（仿 Rainbow） */
+.testimonials-hero {
+    padding: 32px 0;
+    margin-bottom: 32px;
+}
+.testimonials-hero.the-head {
+    background: var(--brand-blue);
+}
+
+.testimonials-hero-inner {
+    max-width: none;
+    text-align: left;
+    padding: 0 16px;
+}
+
+.testimonials-hero-inner h1 {
+    font-size: 48px;
+    color: #ffffff;
+}
+
+/* 描述内容：限制在 80% 或 760px 内居中 */
+.testimonials-hero-desc {
+    max-width: 760px;
+    margin: 0 auto;      /* 居中 */
+    text-align: center;  /* 内容居中 */
+    padding-top: 8px;
+}
+
+.testimonials-hero-desc h2 {
+    color: var(--brand-red);
+}
+
+.testimonials-hero-desc p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--ink);
+}
+
+/* 中间一列的 Testimonials 列表容器 */
+.testimonials-section {
+    padding: 0 16px;
+}
+
+.testimonials-container {
+    width: 60%;
+    margin: 0 auto;
+}
+/* 手机、平板时稍微放宽一点 */
+@media (max-width: 1024px) {
+    .testimonials-container {
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+@media (max-width: 768px) {
+    .testimonials-container {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+  
+/* 单条评价：仿 Rainbow 的长条文字块 */
+.testimonial {
+    display: flex;
+    align-items: flex-start;
+    padding: 24px 24px 20px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    border-left: 4px solid var(--brand-red); /* 你的主题红色 */
+}
+  
+/* 左边引号图标 */
+.quote-mark {
+    font-size: 40px;
+    line-height: 1;
+    margin-right: 16px;
+    color: var(--brand-red);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* 右侧正文 */
+.testimonial-body {
+    flex: 1;
+}
+
+/* 正文内容 */
+.testimonial-text {
+    margin: 0 0 12px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--ink);
+}
+
+/* 底部姓名 + 地点 + 星级 */
+.testimonial-meta {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.testimonial-name {
+    font-weight: 700;
+}
+
+.testimonial-extra {
+    color: #777;
+}
+
+/* 星级 */
+.testimonial-stars {
+    margin-left: 8px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    color: var(--star); /* 金黄色 */
+}
+
+/* Promise 区块 */
+.testimonial-promise {
+    margin-top: 28px;
+    padding: 16px 20px;
+    background: var(--bg);
+    border: 1px solid rgba(0,0,0,.04);
+    color: car(--muted);
+    font-size: 14px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* 响应式：平板 & 手机 */
+@media (max-width: 768px) {
+    .testimonials-main {
+        padding-top: 80px;
+    }
+
+    .testimonial {
+        padding: 20px 18px 18px;
+        border-radius: 10px;
+    }
+
+    .quote-mark {
+        font-size: 32px;
+        margin-right: 12px;
+    }
+
+    .testimonials-hero-inner h1 {
+        font-size: 26px;
+    }
+
+    .testimonials-hero-inner p {
+        font-size: 14px;
+    }
+}
+  

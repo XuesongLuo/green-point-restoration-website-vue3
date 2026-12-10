@@ -1,0 +1,340 @@
+[
+  {
+    "width": 320,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 35,
+        "right": 285,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 285,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 285,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 285,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 360,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 35,
+        "right": 325,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 325,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 325,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 325,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 35,
+        "right": 340,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 340,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 340,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 340,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 35,
+        "right": 355,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 355,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 355,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 355,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 640,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 35,
+        "right": 605,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 605,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 605,
+        "fontSize": "16px"
+      },
+      {
+        "left": 35,
+        "right": 605,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 641,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 324.078125,
+        "right": 576,
+        "fontSize": "16px"
+      },
+      {
+        "left": 324.078125,
+        "right": 576,
+        "fontSize": "16px"
+      },
+      {
+        "left": 324.078125,
+        "right": 576,
+        "fontSize": "16px"
+      },
+      {
+        "left": 324.078125,
+        "right": 576,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 377,
+        "right": 703,
+        "fontSize": "16px"
+      },
+      {
+        "left": 377,
+        "right": 703,
+        "fontSize": "16px"
+      },
+      {
+        "left": 377,
+        "right": 703,
+        "fontSize": "16px"
+      },
+      {
+        "left": 377,
+        "right": 703,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 900,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 432,
+        "right": 835,
+        "fontSize": "16px"
+      },
+      {
+        "left": 432,
+        "right": 835,
+        "fontSize": "16px"
+      },
+      {
+        "left": 432,
+        "right": 835,
+        "fontSize": "16px"
+      },
+      {
+        "left": 432,
+        "right": 835,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 901,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 443,
+        "right": 836,
+        "fontSize": "16px"
+      },
+      {
+        "left": 443,
+        "right": 836,
+        "fontSize": "16px"
+      },
+      {
+        "left": 443,
+        "right": 836,
+        "fontSize": "16px"
+      },
+      {
+        "left": 443,
+        "right": 836,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 492.1875,
+        "right": 959,
+        "fontSize": "16px"
+      },
+      {
+        "left": 492.1875,
+        "right": 959,
+        "fontSize": "16px"
+      },
+      {
+        "left": 492.1875,
+        "right": 959,
+        "fontSize": "16px"
+      },
+      {
+        "left": 492.1875,
+        "right": 959,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 604.1875,
+        "right": 1167,
+        "fontSize": "16px"
+      },
+      {
+        "left": 604.1875,
+        "right": 1167,
+        "fontSize": "16px"
+      },
+      {
+        "left": 604.1875,
+        "right": 1167,
+        "fontSize": "16px"
+      },
+      {
+        "left": 604.1875,
+        "right": 1167,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 684.1875,
+        "right": 1247,
+        "fontSize": "16px"
+      },
+      {
+        "left": 684.1875,
+        "right": 1247,
+        "fontSize": "16px"
+      },
+      {
+        "left": 684.1875,
+        "right": 1247,
+        "fontSize": "16px"
+      },
+      {
+        "left": 684.1875,
+        "right": 1247,
+        "fontSize": "16px"
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "noOverflow": true,
+    "fieldWidths": [
+      {
+        "left": 924.1875,
+        "right": 1487,
+        "fontSize": "16px"
+      },
+      {
+        "left": 924.1875,
+        "right": 1487,
+        "fontSize": "16px"
+      },
+      {
+        "left": 924.1875,
+        "right": 1487,
+        "fontSize": "16px"
+      },
+      {
+        "left": 924.1875,
+        "right": 1487,
+        "fontSize": "16px"
+      }
+    ]
+  }
+]

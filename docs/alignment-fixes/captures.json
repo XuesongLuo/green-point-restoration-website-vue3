@@ -1,0 +1,32 @@
+[
+  {
+    "name": "homepage",
+    "width": 1440,
+    "box": {
+      "x": 288,
+      "y": 2263.203125,
+      "width": 864,
+      "height": 380.78125
+    }
+  },
+  {
+    "name": "homepage",
+    "width": 1100,
+    "box": {
+      "x": 220,
+      "y": 2530.59375,
+      "width": 660,
+      "height": 764.78125
+    }
+  },
+  {
+    "name": "contact",
+    "width": 1440,
+    "box": {
+      "x": 144,
+      "y": 520.375,
+      "width": 1152,
+      "height": 120
+    }
+  }
+]

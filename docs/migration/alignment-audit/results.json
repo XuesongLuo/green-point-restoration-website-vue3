@@ -1,0 +1,2078 @@
+[
+  {
+    "name": "homepage",
+    "width": 1440,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 25,
+          "y": 0,
+          "w": 1390,
+          "h": 96,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 25,
+          "y": 107,
+          "w": 1390,
+          "h": 56,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "Restoring Your Property, Restoring Your Life Water",
+          "x": 144,
+          "y": 274,
+          "w": 1152,
+          "h": 177.59375,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Professional Restoration Services From water damag",
+          "x": 144,
+          "y": 601.59375,
+          "w": 1152,
+          "h": 109.0625,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Water Damage Restoration Extraction, structural dr",
+          "x": 144,
+          "y": 728.65625,
+          "w": 1152,
+          "h": 339.28125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Why Choose Us？ Certified, fast, and insurance-frie",
+          "x": 144,
+          "y": 1173.9375,
+          "w": 1152,
+          "h": 792.984375,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Customer Reviews \n                        Homeowne",
+          "x": 0,
+          "y": 2087.921875,
+          "w": 1440,
+          "h": 560.0625,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 144,
+          "y": 2728.984375,
+          "w": 1152,
+          "h": 330.28125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 144,
+          "y": 3059.265625,
+          "w": 1152,
+          "h": 57.59375,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [
+        {
+          "text": "“ \n                        A burst pipe flooded ou",
+          "x": 288,
+          "y": 2263.203125,
+          "w": 864,
+          "h": 384.78125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "center"
+        }
+      ],
+      ".review-card": [
+        {
+          "text": "“ \n                        A burst pipe flooded ou",
+          "x": 288,
+          "y": 2263.203125,
+          "w": 272,
+          "h": 384.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "“ \n                        We had mold growing beh",
+          "x": 584,
+          "y": 2263.203125,
+          "w": 272,
+          "h": 384.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "“ \n                        My hallway flooded afte",
+          "x": 880,
+          "y": 2263.203125,
+          "w": 272,
+          "h": 384.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-meta": [
+        {
+          "text": "Emily S. ★★★★★",
+          "x": 309,
+          "y": 2582.203125,
+          "w": 230,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "James R. ★★★★★",
+          "x": 605,
+          "y": 2556.203125,
+          "w": 230,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Laura & Anthony ★★★★★",
+          "x": 901,
+          "y": 2582.203125,
+          "w": 230,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-name": [
+        {
+          "text": "Emily S.",
+          "x": 309,
+          "y": 2582.203125,
+          "w": 230,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "James R.",
+          "x": 605,
+          "y": 2556.203125,
+          "w": 230,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Laura & Anthony",
+          "x": 901,
+          "y": 2582.203125,
+          "w": 230,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-stars": [
+        {
+          "text": "★★★★★",
+          "x": 309,
+          "y": 2608.59375,
+          "w": 230,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "★★★★★",
+          "x": 605,
+          "y": 2582.59375,
+          "w": 230,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "★★★★★",
+          "x": 901,
+          "y": 2608.59375,
+          "w": 230,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".service-card": [
+        {
+          "text": "Water Damage Restoration Extraction, structural dr",
+          "x": 144,
+          "y": 728.65625,
+          "w": 267,
+          "h": 339.28125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Fire & Smoke Damage Restoration Soot & odor remova",
+          "x": 439,
+          "y": 728.65625,
+          "w": 267,
+          "h": 339.28125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Mold Removal and Remediation Containment, HEPA fil",
+          "x": 734,
+          "y": 728.65625,
+          "w": 267,
+          "h": 339.28125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Full Restoration From plans & permits to finishes ",
+          "x": 1029,
+          "y": 728.65625,
+          "w": 267,
+          "h": 339.28125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".service-name": [
+        {
+          "text": "Water Damage Restoration",
+          "x": 168,
+          "y": 800.65625,
+          "w": 219,
+          "h": 144,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Fire & Smoke Damage Restoration",
+          "x": 463,
+          "y": 752.65625,
+          "w": 219,
+          "h": 192,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Mold Removal and Remediation",
+          "x": 758,
+          "y": 800.65625,
+          "w": 219,
+          "h": 144,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Full Restoration",
+          "x": 1053,
+          "y": 868.953125,
+          "w": 219,
+          "h": 96,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".contact-callout": [],
+      ".callout-logo": [],
+      ".callout-center": [],
+      ".callout-spacer": [],
+      ".contact-form-wrapper": [],
+      ".contact-side-panel": [],
+      ".rs-field": [],
+      ".rs-primary-btn": []
+    }
+  },
+  {
+    "name": "homepage",
+    "width": 1100,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 25,
+          "y": 0,
+          "w": 1050,
+          "h": 96,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 25,
+          "y": 107,
+          "w": 1050,
+          "h": 56,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "Restoring Your Property, Restoring Your Life Water",
+          "x": 110,
+          "y": 274,
+          "w": 880,
+          "h": 254.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Professional Restoration Services From water damag",
+          "x": 110,
+          "y": 678.390625,
+          "w": 880,
+          "h": 128.078125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Water Damage Restoration Extraction, structural dr",
+          "x": 110,
+          "y": 824.46875,
+          "w": 880,
+          "h": 322.453125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Why Choose Us？ Certified, fast, and insurance-frie",
+          "x": 110,
+          "y": 1252.921875,
+          "w": 880,
+          "h": 991.890625,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Customer Reviews \n                        Homeowne",
+          "x": 0,
+          "y": 2365.8125,
+          "w": 1100,
+          "h": 933.5625,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 110,
+          "y": 3380.375,
+          "w": 880,
+          "h": 352.78125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 110,
+          "y": 3733.15625,
+          "w": 880,
+          "h": 57.59375,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [
+        {
+          "text": "“ \n                        A burst pipe flooded ou",
+          "x": 220,
+          "y": 2530.59375,
+          "w": 660,
+          "h": 768.78125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "center"
+        }
+      ],
+      ".review-card": [
+        {
+          "text": "“ \n                        A burst pipe flooded ou",
+          "x": 220,
+          "y": 2530.59375,
+          "w": 318,
+          "h": 360,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "“ \n                        We had mold growing beh",
+          "x": 562,
+          "y": 2530.59375,
+          "w": 318,
+          "h": 360,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "“ \n                        My hallway flooded afte",
+          "x": 220,
+          "y": 2914.59375,
+          "w": 318,
+          "h": 384.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-meta": [
+        {
+          "text": "Emily S. ★★★★★",
+          "x": 241,
+          "y": 2798.09375,
+          "w": 276,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "James R. ★★★★★",
+          "x": 583,
+          "y": 2798.09375,
+          "w": 276,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Laura & Anthony ★★★★★",
+          "x": 241,
+          "y": 3233.59375,
+          "w": 276,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-name": [
+        {
+          "text": "Emily S.",
+          "x": 241,
+          "y": 2798.09375,
+          "w": 276,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "James R.",
+          "x": 583,
+          "y": 2798.09375,
+          "w": 276,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Laura & Anthony",
+          "x": 241,
+          "y": 3233.59375,
+          "w": 276,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-stars": [
+        {
+          "text": "★★★★★",
+          "x": 241,
+          "y": 2824.484375,
+          "w": 276,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "★★★★★",
+          "x": 583,
+          "y": 2824.484375,
+          "w": 276,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "★★★★★",
+          "x": 241,
+          "y": 3259.984375,
+          "w": 276,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".service-card": [
+        {
+          "text": "Water Damage Restoration Extraction, structural dr",
+          "x": 110,
+          "y": 824.46875,
+          "w": 199,
+          "h": 322.453125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Fire & Smoke Damage Restoration Soot & odor remova",
+          "x": 337,
+          "y": 824.46875,
+          "w": 199,
+          "h": 322.453125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Mold Removal and Remediation Containment, HEPA fil",
+          "x": 564,
+          "y": 824.46875,
+          "w": 199,
+          "h": 322.453125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Full Restoration From plans & permits to finishes ",
+          "x": 791,
+          "y": 824.46875,
+          "w": 199,
+          "h": 322.453125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".service-name": [
+        {
+          "text": "Water Damage Restoration",
+          "x": 134,
+          "y": 907.484375,
+          "w": 151,
+          "h": 116.15625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Fire & Smoke Damage Restoration",
+          "x": 361,
+          "y": 848.46875,
+          "w": 151,
+          "h": 154.875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Mold Removal and Remediation",
+          "x": 588,
+          "y": 848.46875,
+          "w": 151,
+          "h": 154.875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Full Restoration",
+          "x": 815,
+          "y": 946.203125,
+          "w": 151,
+          "h": 77.4375,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".contact-callout": [],
+      ".callout-logo": [],
+      ".callout-center": [],
+      ".callout-spacer": [],
+      ".contact-form-wrapper": [],
+      ".contact-side-panel": [],
+      ".rs-field": [],
+      ".rs-primary-btn": []
+    }
+  },
+  {
+    "name": "homepage",
+    "width": 768,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 12,
+          "y": 0,
+          "w": 744,
+          "h": 72,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 12,
+          "y": 73,
+          "w": 744,
+          "h": 0,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "Restoring Your Property, Restoring Your Life Water",
+          "x": 76.796875,
+          "y": 214.390625,
+          "w": 614.390625,
+          "h": 199.96875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Professional Restoration Services From water damag",
+          "x": 76.796875,
+          "y": 564.359375,
+          "w": 614.390625,
+          "h": 125.1875,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Water Damage Restoration Extraction, structural dr",
+          "x": 76.796875,
+          "y": 707.546875,
+          "w": 614.390625,
+          "h": 622,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Why Choose Us？ Certified, fast, and insurance-frie",
+          "x": 76.796875,
+          "y": 1435.546875,
+          "w": 614.390625,
+          "h": 1364.421875,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Customer Reviews \n                        Homeowne",
+          "x": 0,
+          "y": 2920.96875,
+          "w": 768,
+          "h": 929.5625,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 76.796875,
+          "y": 3931.53125,
+          "w": 614.390625,
+          "h": 528.765625,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 76.796875,
+          "y": 4460.296875,
+          "w": 614.390625,
+          "h": 95.1875,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [
+        {
+          "text": "“ \n                        A burst pipe flooded ou",
+          "x": 76.796875,
+          "y": 3085.75,
+          "w": 614.390625,
+          "h": 764.78125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "center"
+        }
+      ],
+      ".review-card": [
+        {
+          "text": "“ \n                        A burst pipe flooded ou",
+          "x": 76.796875,
+          "y": 3085.75,
+          "w": 297.1875,
+          "h": 360,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "“ \n                        We had mold growing beh",
+          "x": 393.984375,
+          "y": 3085.75,
+          "w": 297.203125,
+          "h": 360,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "“ \n                        My hallway flooded afte",
+          "x": 235.390625,
+          "y": 3465.75,
+          "w": 297.1875,
+          "h": 384.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-meta": [
+        {
+          "text": "Emily S. ★★★★★",
+          "x": 97.796875,
+          "y": 3378.75,
+          "w": 255.1875,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "James R. ★★★★★",
+          "x": 414.984375,
+          "y": 3378.75,
+          "w": 255.203125,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Laura & Anthony ★★★★★",
+          "x": 256.390625,
+          "y": 3784.75,
+          "w": 255.1875,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-name": [
+        {
+          "text": "Emily S.",
+          "x": 97.796875,
+          "y": 3378.75,
+          "w": 255.1875,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "James R.",
+          "x": 414.984375,
+          "y": 3378.75,
+          "w": 255.203125,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Laura & Anthony",
+          "x": 256.390625,
+          "y": 3784.75,
+          "w": 255.1875,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-stars": [
+        {
+          "text": "★★★★★",
+          "x": 97.796875,
+          "y": 3405.140625,
+          "w": 255.1875,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "★★★★★",
+          "x": 414.984375,
+          "y": 3405.140625,
+          "w": 255.203125,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "★★★★★",
+          "x": 256.390625,
+          "y": 3811.140625,
+          "w": 255.1875,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".service-card": [
+        {
+          "text": "Water Damage Restoration Extraction, structural dr",
+          "x": 76.796875,
+          "y": 707.546875,
+          "w": 296.1875,
+          "h": 300,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Fire & Smoke Damage Restoration Soot & odor remova",
+          "x": 394.984375,
+          "y": 707.546875,
+          "w": 296.203125,
+          "h": 300,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Mold Removal and Remediation Containment, HEPA fil",
+          "x": 76.796875,
+          "y": 1029.546875,
+          "w": 296.1875,
+          "h": 300,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Full Restoration From plans & permits to finishes ",
+          "x": 394.984375,
+          "y": 1029.546875,
+          "w": 296.203125,
+          "h": 300,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".service-name": [
+        {
+          "text": "Water Damage Restoration",
+          "x": 100.796875,
+          "y": 813.890625,
+          "w": 248.1875,
+          "h": 70.375,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Fire & Smoke Damage Restoration",
+          "x": 418.984375,
+          "y": 799,
+          "w": 248.203125,
+          "h": 105.5625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Mold Removal and Remediation",
+          "x": 100.796875,
+          "y": 1156.1875,
+          "w": 248.1875,
+          "h": 70.375,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Full Restoration",
+          "x": 418.984375,
+          "y": 1191.375,
+          "w": 248.203125,
+          "h": 35.1875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".contact-callout": [],
+      ".callout-logo": [],
+      ".callout-center": [],
+      ".callout-spacer": [],
+      ".contact-form-wrapper": [],
+      ".contact-side-panel": [],
+      ".rs-field": [],
+      ".rs-primary-btn": []
+    }
+  },
+  {
+    "name": "homepage",
+    "width": 390,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 12,
+          "y": 0,
+          "w": 366,
+          "h": 72,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 12,
+          "y": 73,
+          "w": 366,
+          "h": 0,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "Restoring Your Property, Restoring Your Life Water",
+          "x": 39,
+          "y": 214.390625,
+          "w": 312,
+          "h": 235.15625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Professional Restoration Services From water damag",
+          "x": 39,
+          "y": 599.546875,
+          "w": 312,
+          "h": 240.375,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Water Damage Restoration Extraction, structural dr",
+          "x": 39,
+          "y": 857.921875,
+          "w": 312,
+          "h": 1254,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Why Choose Us？ Certified, fast, and insurance-frie",
+          "x": 39,
+          "y": 2217.921875,
+          "w": 312,
+          "h": 1519.046875,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Customer Reviews \n                        Homeowne",
+          "x": 0,
+          "y": 3857.96875,
+          "w": 390,
+          "h": 1335.15625,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 39,
+          "y": 5274.125,
+          "w": 312,
+          "h": 902.203125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 39,
+          "y": 6176.328125,
+          "w": 312,
+          "h": 132.78125,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [
+        {
+          "text": "“ \n                        A burst pipe flooded ou",
+          "x": 19.5,
+          "y": 4048.34375,
+          "w": 351,
+          "h": 1144.78125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "center"
+        }
+      ],
+      ".review-card": [
+        {
+          "text": "“ \n                        A burst pipe flooded ou",
+          "x": 19.5,
+          "y": 4048.34375,
+          "w": 351,
+          "h": 360,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "“ \n                        We had mold growing beh",
+          "x": 19.5,
+          "y": 4428.34375,
+          "w": 351,
+          "h": 360,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "“ \n                        My hallway flooded afte",
+          "x": 19.5,
+          "y": 4808.34375,
+          "w": 351,
+          "h": 384.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-meta": [
+        {
+          "text": "Emily S. ★★★★★",
+          "x": 40.5,
+          "y": 4315.84375,
+          "w": 309,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "James R. ★★★★★",
+          "x": 40.5,
+          "y": 4670.34375,
+          "w": 309,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Laura & Anthony ★★★★★",
+          "x": 40.5,
+          "y": 5127.34375,
+          "w": 309,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-name": [
+        {
+          "text": "Emily S.",
+          "x": 40.5,
+          "y": 4315.84375,
+          "w": 309,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "James R.",
+          "x": 40.5,
+          "y": 4670.34375,
+          "w": 309,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Laura & Anthony",
+          "x": 40.5,
+          "y": 5127.34375,
+          "w": 309,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".review-stars": [
+        {
+          "text": "★★★★★",
+          "x": 40.5,
+          "y": 4342.234375,
+          "w": 309,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "★★★★★",
+          "x": 40.5,
+          "y": 4696.734375,
+          "w": 309,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "★★★★★",
+          "x": 40.5,
+          "y": 5153.734375,
+          "w": 309,
+          "h": 22.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".service-card": [
+        {
+          "text": "Water Damage Restoration Extraction, structural dr",
+          "x": 39,
+          "y": 857.921875,
+          "w": 312,
+          "h": 300,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Fire & Smoke Damage Restoration Soot & odor remova",
+          "x": 39,
+          "y": 1175.921875,
+          "w": 312,
+          "h": 300,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Mold Removal and Remediation Containment, HEPA fil",
+          "x": 39,
+          "y": 1493.921875,
+          "w": 312,
+          "h": 300,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Full Restoration From plans & permits to finishes ",
+          "x": 39,
+          "y": 1811.921875,
+          "w": 312,
+          "h": 300,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".service-name": [
+        {
+          "text": "Water Damage Restoration",
+          "x": 63,
+          "y": 984.5625,
+          "w": 264,
+          "h": 70.375,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Fire & Smoke Damage Restoration",
+          "x": 63,
+          "y": 1302.5625,
+          "w": 264,
+          "h": 70.375,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Mold Removal and Remediation",
+          "x": 63,
+          "y": 1620.5625,
+          "w": 264,
+          "h": 70.375,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Full Restoration",
+          "x": 63,
+          "y": 1973.75,
+          "w": 264,
+          "h": 35.1875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".contact-callout": [],
+      ".callout-logo": [],
+      ".callout-center": [],
+      ".callout-spacer": [],
+      ".contact-form-wrapper": [],
+      ".contact-side-panel": [],
+      ".rs-field": [],
+      ".rs-primary-btn": []
+    }
+  },
+  {
+    "name": "contact",
+    "width": 1440,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 25,
+          "y": 0,
+          "w": 1390,
+          "h": 96,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 25,
+          "y": 107,
+          "w": 1390,
+          "h": 56,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "Home › Contact Us",
+          "x": 144,
+          "y": 174,
+          "w": 1152,
+          "h": 38.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Contact Us",
+          "x": 144,
+          "y": 244.390625,
+          "w": 1152,
+          "h": 76.796875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Contact Green Point Restoration Master \n          ",
+          "x": 144,
+          "y": 386.1875,
+          "w": 1152,
+          "h": 101.1875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Call now for 24/7 emergency service \n             ",
+          "x": 144,
+          "y": 520.375,
+          "w": 1152,
+          "h": 120,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Send Us a Message First Name *  Last Name *  Zip /",
+          "x": 144,
+          "y": 681.375,
+          "w": 1152,
+          "h": 959.484375,
+          "display": "grid",
+          "alignItems": "flow-start",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Why Choose Us？ Certified, fast, and insurance-frie",
+          "x": 144,
+          "y": 1745.859375,
+          "w": 1152,
+          "h": 792.984375,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 144,
+          "y": 2594.84375,
+          "w": 1152,
+          "h": 330.28125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 144,
+          "y": 2925.125,
+          "w": 1152,
+          "h": 57.59375,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [],
+      ".review-card": [],
+      ".review-meta": [],
+      ".review-name": [],
+      ".review-stars": [],
+      ".service-card": [],
+      ".service-name": [],
+      ".contact-callout": [
+        {
+          "text": "Call now for 24/7 emergency service \n             ",
+          "x": 144,
+          "y": 520.375,
+          "w": 1152,
+          "h": 120,
+          "display": "grid",
+          "alignItems": "center",
+          "justifyContent": "normal"
+        }
+      ],
+      ".callout-logo": [],
+      ".callout-center": [
+        {
+          "text": "Call now for 24/7 emergency service \n             ",
+          "x": 300,
+          "y": 539.984375,
+          "w": 908,
+          "h": 80.78125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".callout-spacer": [
+        {
+          "text": "",
+          "x": 1224,
+          "y": 579.875,
+          "w": 52,
+          "h": 1,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".contact-form-wrapper": [
+        {
+          "text": "Send Us a Message First Name *  Last Name *  Zip /",
+          "x": 144,
+          "y": 681.375,
+          "w": 700.140625,
+          "h": 959.484375,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".contact-side-panel": [
+        {
+          "text": "Get in Touch  Green Point Restoration Master \n    ",
+          "x": 884.140625,
+          "y": 681.375,
+          "w": 411.84375,
+          "h": 298.390625,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".rs-field": [],
+      ".rs-primary-btn": []
+    }
+  },
+  {
+    "name": "contact",
+    "width": 768,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 12,
+          "y": 0,
+          "w": 744,
+          "h": 72,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 12,
+          "y": 73,
+          "w": 744,
+          "h": 0,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "Home › Contact Us",
+          "x": 76.796875,
+          "y": 114.390625,
+          "w": 614.390625,
+          "h": 38.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Contact Us",
+          "x": 76.796875,
+          "y": 184.78125,
+          "w": 614.390625,
+          "h": 76.796875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Contact Green Point Restoration Master \n          ",
+          "x": 76.796875,
+          "y": 326.578125,
+          "w": 614.390625,
+          "h": 101.1875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Call now for 24/7 emergency service \n             ",
+          "x": 76.796875,
+          "y": 460.765625,
+          "w": 614.390625,
+          "h": 120,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Send Us a Message First Name *  Last Name *  Zip /",
+          "x": 76.796875,
+          "y": 621.765625,
+          "w": 614.390625,
+          "h": 1278.5625,
+          "display": "grid",
+          "alignItems": "flow-start",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Why Choose Us？ Certified, fast, and insurance-frie",
+          "x": 76.796875,
+          "y": 2005.328125,
+          "w": 614.390625,
+          "h": 1364.421875,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 76.796875,
+          "y": 3425.75,
+          "w": 614.390625,
+          "h": 528.765625,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 76.796875,
+          "y": 3954.515625,
+          "w": 614.390625,
+          "h": 95.1875,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [],
+      ".review-card": [],
+      ".review-meta": [],
+      ".review-name": [],
+      ".review-stars": [],
+      ".service-card": [],
+      ".service-name": [],
+      ".contact-callout": [
+        {
+          "text": "Call now for 24/7 emergency service \n             ",
+          "x": 76.796875,
+          "y": 460.765625,
+          "w": 614.390625,
+          "h": 120,
+          "display": "grid",
+          "alignItems": "center",
+          "justifyContent": "normal"
+        }
+      ],
+      ".callout-logo": [],
+      ".callout-center": [
+        {
+          "text": "Call now for 24/7 emergency service \n             ",
+          "x": 232.796875,
+          "y": 461.171875,
+          "w": 370.390625,
+          "h": 119.171875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".callout-spacer": [
+        {
+          "text": "",
+          "x": 619.1875,
+          "y": 520.265625,
+          "w": 52,
+          "h": 1,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".contact-form-wrapper": [
+        {
+          "text": "Send Us a Message First Name *  Last Name *  Zip /",
+          "x": 76.796875,
+          "y": 621.765625,
+          "w": 614.390625,
+          "h": 940.171875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".contact-side-panel": [
+        {
+          "text": "Get in Touch  Green Point Restoration Master \n    ",
+          "x": 76.796875,
+          "y": 1601.9375,
+          "w": 614.390625,
+          "h": 298.390625,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".rs-field": [],
+      ".rs-primary-btn": []
+    }
+  },
+  {
+    "name": "request-service",
+    "width": 1440,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 25,
+          "y": 0,
+          "w": 1390,
+          "h": 96,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 25,
+          "y": 107,
+          "w": 1390,
+          "h": 56,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 144,
+          "y": 1165.21875,
+          "w": 1152,
+          "h": 330.28125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 144,
+          "y": 1495.5,
+          "w": 1152,
+          "h": 57.59375,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [],
+      ".review-card": [],
+      ".review-meta": [],
+      ".review-name": [],
+      ".review-stars": [],
+      ".service-card": [],
+      ".service-name": [],
+      ".contact-callout": [],
+      ".callout-logo": [],
+      ".callout-center": [],
+      ".callout-spacer": [],
+      ".contact-form-wrapper": [],
+      ".contact-side-panel": [],
+      ".rs-field": [
+        {
+          "text": "First Name *",
+          "x": 216,
+          "y": 397.1875,
+          "w": 273.328125,
+          "h": 65.984375,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Last Name *",
+          "x": 503.328125,
+          "y": 397.1875,
+          "w": 273.34375,
+          "h": 65.984375,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Street Address *",
+          "x": 216,
+          "y": 475.171875,
+          "w": 560.671875,
+          "h": 65.984375,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Optional: Apt, suite, etc.",
+          "x": 216,
+          "y": 553.15625,
+          "w": 560.671875,
+          "h": 65.984375,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "City *",
+          "x": 216,
+          "y": 631.140625,
+          "w": 177.546875,
+          "h": 65.984375,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "State *",
+          "x": 407.546875,
+          "y": 631.140625,
+          "w": 177.5625,
+          "h": 65.984375,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Zip/Postal Code *",
+          "x": 599.109375,
+          "y": 631.140625,
+          "w": 177.5625,
+          "h": 65.984375,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Email *",
+          "x": 216,
+          "y": 709.125,
+          "w": 273.328125,
+          "h": 93.171875,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Phone Number *  \n                      Phone Numbe",
+          "x": 503.328125,
+          "y": 709.125,
+          "w": 273.34375,
+          "h": 93.171875,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Yes! You can text me service reminders and other m",
+          "x": 216,
+          "y": 814.296875,
+          "w": 560.671875,
+          "h": 103.140625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "By entering my email address, I agree to receive e",
+          "x": 216,
+          "y": 929.4375,
+          "w": 560.671875,
+          "h": 44.78125,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".rs-primary-btn": [
+        {
+          "text": "Submit & Continue",
+          "x": 216,
+          "y": 992.21875,
+          "w": 205.984375,
+          "h": 45,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ]
+    }
+  },
+  {
+    "name": "request-service-step2",
+    "width": 1440,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 25,
+          "y": 0,
+          "w": 1390,
+          "h": 96,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 25,
+          "y": 107,
+          "w": 1390,
+          "h": 56,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 144,
+          "y": 838.53125,
+          "w": 1152,
+          "h": 330.28125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 144,
+          "y": 1168.8125,
+          "w": 1152,
+          "h": 57.59375,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [],
+      ".review-card": [],
+      ".review-meta": [],
+      ".review-name": [],
+      ".review-stars": [],
+      ".service-card": [],
+      ".service-name": [],
+      ".contact-callout": [],
+      ".callout-logo": [],
+      ".callout-center": [],
+      ".callout-spacer": [],
+      ".contact-form-wrapper": [],
+      ".contact-side-panel": [],
+      ".rs-field": [
+        {
+          "text": "Request Services *  Residential  Commercial",
+          "x": 216,
+          "y": 449.96875,
+          "w": 1008,
+          "h": 48.78125,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Select Service * Select Water Damage Restoration F",
+          "x": 216,
+          "y": 510.75,
+          "w": 1008,
+          "h": 62.390625,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "How did you hear about us? Select a referral metho",
+          "x": 216,
+          "y": 585.140625,
+          "w": 1008,
+          "h": 62.390625,
+          "display": "flex",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".rs-primary-btn": [
+        {
+          "text": "Send",
+          "x": 216,
+          "y": 665.53125,
+          "w": 88.015625,
+          "h": 45,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ]
+    }
+  },
+  {
+    "name": "customer-testimonials",
+    "width": 1440,
+    "overflow": false,
+    "items": {
+      ".site-header .header-80": [
+        {
+          "text": "460 W Lambert Rd, Unit H, Brea, CA 92821",
+          "x": 25,
+          "y": 0,
+          "w": 1390,
+          "h": 96,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        },
+        {
+          "text": "Home Services Water Damage Fire & Smoke Damage Mol",
+          "x": 25,
+          "y": 107,
+          "w": 1390,
+          "h": 56,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        }
+      ],
+      ".container": [
+        {
+          "text": "Home › Testimonials",
+          "x": 144,
+          "y": 174,
+          "w": 1152,
+          "h": 38.390625,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "Customer Testimonials",
+          "x": 144,
+          "y": 244.390625,
+          "w": 1152,
+          "h": 76.796875,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA ",
+          "x": 144,
+          "y": 1866.40625,
+          "w": 1152,
+          "h": 330.28125,
+          "display": "grid",
+          "alignItems": "normal",
+          "justifyContent": "normal"
+        },
+        {
+          "text": "© 2025 Green Point Restoration Master. All rights ",
+          "x": 144,
+          "y": 2196.6875,
+          "w": 1152,
+          "h": 57.59375,
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between"
+        }
+      ],
+      ".reviews-grid": [],
+      ".review-card": [],
+      ".review-meta": [],
+      ".review-name": [],
+      ".review-stars": [],
+      ".service-card": [],
+      ".service-name": [],
+      ".contact-callout": [],
+      ".callout-logo": [],
+      ".callout-center": [],
+      ".callout-spacer": [],
+      ".contact-form-wrapper": [],
+      ".contact-side-panel": [],
+      ".rs-field": [],
+      ".rs-primary-btn": []
+    }
+  }
+]

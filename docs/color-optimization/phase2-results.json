@@ -1,0 +1,22 @@
+{
+  ".reviews-link": {
+    "color": "rgb(42, 56, 144)",
+    "background": "rgba(0, 0, 0, 0)"
+  },
+  ".review-toggle": {
+    "color": "rgb(42, 56, 144)",
+    "background": "rgba(0, 0, 0, 0)"
+  },
+  ".service-link": {
+    "color": "rgb(255, 255, 255)",
+    "background": "rgba(0, 0, 0, 0)"
+  },
+  ".cta-btn": {
+    "color": "rgb(255, 255, 255)",
+    "background": "rgb(191, 30, 45)"
+  },
+  ".phone-number": {
+    "color": "rgb(191, 30, 45)",
+    "background": "rgba(0, 0, 0, 0)"
+  }
+}

@@ -1,0 +1,368 @@
+/* =========================================
+   About Page – Green Point Restoration
+   ========================================= */
+
+main.page {
+  background: var(--bg);
+}
+.section {
+  padding: 0;
+}
+
+/* 面包屑 */
+.page-breadcrumbs {
+  padding: 8px 16px 8px;   /* 和 hero 一样的左右 16px，对齐 */
+  font-size: 14px;
+}
+.breadcrumbs-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+/* 链接样式 */
+.breadcrumbs-inner a {
+  color: var(--brand-red);        /* 用你现在的主题红 */
+  text-decoration: none;
+  font-weight: 600;
+}
+.breadcrumbs-inner a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+/* 分隔符 › */
+.crumb-separator {
+  color: var(--muted);
+  padding: 0 2px;
+  margin:0 10px;
+}
+/* 当前页 */
+.breadcrumbs-inner .current {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ===============================
+   1) 顶部简介区域 About Hero
+   =============================== */
+
+.about-hero {
+  background: #ffffff;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+  padding-top: 32px;
+  padding-bottom: 32px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.about-hero.the-head {
+  background: var(--brand-blue);  
+}
+.about-hero-head {
+  padding: 0 16px;
+}
+.about-hero-head h1 {
+  font-size: 48px;
+  color: #ffffff;
+}
+
+.about-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  padding-block: 40px;
+}
+
+.about-hero-copy .lead {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.about-hero-copy p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.about-hero-image img {
+  width: 100%;
+  display: block;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  object-fit: cover;
+}
+
+/* ===============================
+   2) Purpose & Vision
+   =============================== */
+
+.purpose-vision {
+  background: var(--bg);
+  padding-top: 40px;
+}
+
+.purpose-vision h2 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.pv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 18px;
+  margin-bottom: 32px;
+}
+
+.pv-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(0,0,0,.06);
+  padding: 20px 20px 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.05);
+}
+
+.pv-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: var(--brand-blue);
+}
+
+.pv-card p {
+  font-size: 15px;
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+/* ===============================
+   3) R.I.C.H. Code of Values
+   =============================== */
+
+.values-code {
+  background: #ffffff;
+  padding-top: 48px;
+  padding-bottom: 40px;
+  border-top: 1px solid rgba(0,0,0,.04);
+  border-bottom: 1px solid rgba(0,0,0,.04);
+}
+
+.values-code h2 {
+  font-size: 26px;
+  color: var(--brand-blue);
+  font-weight: 600;
+}
+
+.values-intro-text {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* 整体是一列往下排的 R / I / C / H 区块 */
+.values-list {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* 每一条 R / I / C / H 小节：左图 + 右文 + 中间悬浮徽章 */
+.value-block {
+  display: grid;
+  grid-template-columns: minmax(0, 0.4fr) minmax(0, 0.8fr);
+  gap: 24px;
+  align-items: center;
+  background: var(--bg);
+  border-radius: 16px;
+  border: 1px solid rgba(0,0,0,.06);
+  padding: 20px 26px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.04);
+  overflow: hidden;
+}
+
+/* 左侧图片 */
+/* 让左侧图片区域变成正方形 */
+.value-media {
+  position: relative;
+  aspect-ratio: 1 / 1;   /* 固定正方形 */
+  width: 100%;
+  max-width: 300px; 
+  border-radius: 14px;
+}
+
+.value-media img {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  border: 4px solid var(--brand-blue);
+  object-fit: cover;
+}
+
+/* 中间悬浮的 R / I / C / H 徽章 */
+.value-letter-badge {
+  position: absolute;
+  top: 50%;
+  right: -55px; 
+  transform: translateY(-50%);
+  width: 110px;
+  height: 110px;
+  border-radius: 10px;
+  border: 1.8px solid var(--brand-red);
+  display: grid;
+  place-items: center;
+  background: #ffffff;   /* 你的品牌红 */
+  box-shadow: 0 10px 26px rgba(0,0,0,.24);
+  z-index: 2;
+  padding:14px;
+}
+
+.value-letter-badge p {
+    width: 82px;
+    height: 82px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 52px;
+    font-weight: 1000;
+    border-radius: 0.25rem;
+    color: #ffffff;
+    background: var(--brand-red);
+    margin: 0;          
+    padding: 0;
+    line-height: 1;    
+
+}
+
+
+.value-body h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.value-body ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.value-body li {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 4px;
+}
+
+
+
+/* 预留不同块可以稍微做点配色变化（可选） */
+.value-block--respect .value-letter-badge { }
+.value-block--integrity .value-letter-badge { }
+.value-block--customer .value-letter-badge { }
+.value-block--joy .value-letter-badge { }
+
+/* ===============================
+   4) CTA 部分小优化
+   =============================== */
+.about-cta {
+  padding: 24px 0;
+}
+
+.about-cta .cta-slab {
+  /*max-width: 720px;*/
+  margin-inline: auto;
+}
+
+/* ===============================
+   5) 响应式
+   =============================== */
+
+@media (max-width: 1024px) {
+  .about-hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .pv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* 中等屏幕：仍然保持左右布局，但间距稍微小一点 */
+  .value-block {
+    padding: 18px 18px;
+    gap: 18px;
+  }
+
+  .value-letter-badge {
+    width: 105px;               /* 外框缩小 */
+    height: 105px;
+    padding: 12px;  
+  }
+
+  .value-letter-badge p {
+    width: 80px;               /* 内部红色块缩小 */
+    height: 80px;
+    font-size: 48px;           /* 字母比 PC 小一号 */
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  /* 隐藏图片 */
+  .value-media {
+    display: none;
+  }
+
+  /* 整块内容只剩文字一列 */
+  .value-block {
+    position: relative;
+    display: block;
+    padding: 95px 16px 20px;  /* 给顶部留出徽章空间 */
+    text-align: left;
+  }
+
+  /* R / I / C / H 徽章放在最上方、居中 */
+  .value-letter-badge {
+    top: 18px;               /* 距顶部 */
+    left: 50%;
+    transform: translateX(-50%); /* 水平居中 */
+    width: 80px;               /* 外框缩小 */
+    height: 80px;
+    padding: 10px;  
+  }
+
+  .value-letter-badge p {
+    width: 60px;               /* 内部红色块缩小 */
+    height: 60px;
+    font-size: 40px;           /* 字母比 PC 小一号 */
+  }
+
+  /* 标题和文字自然排列在徽章下面 */
+  .value-body h3 {
+    text-align: center;
+    margin-top: 12px;
+  }
+
+  .value-body ul {
+    padding-left: 18px;
+  }
+}
+
+
+@media (max-width: 640px) {
+  .about-hero-inner {
+    padding-block: 28px;
+  }
+
+  .pv-card {
+    padding: 14px 14px 12px;
+  }
+
+  .value-block {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}

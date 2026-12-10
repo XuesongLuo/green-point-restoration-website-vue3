@@ -1,0 +1,34 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Local browser traces and generated reports
+test-results/
+playwright-report/
+# Full-size comparison images are reproducible local evidence (about 125 MB).
+docs/migration/evidence/**/*.png
+docs/alignment-fixes/evidence/**/*.png
+docs/color-optimization/evidence/**/*.png
+docs/about-responsive/evidence/**/*.png
+docs/board-up/evidence/**/*.png
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example

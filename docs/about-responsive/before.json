@@ -1,0 +1,233 @@
+[
+  {
+    "width": 1440,
+    "blocks": [
+      {
+        "letter": "R",
+        "visible": true,
+        "badgeRight": 526,
+        "textLeft": 552.984375,
+        "overlap": false
+      },
+      {
+        "letter": "I",
+        "visible": true,
+        "badgeRight": 526,
+        "textLeft": 552.984375,
+        "overlap": false
+      },
+      {
+        "letter": "C",
+        "visible": true,
+        "badgeRight": 526,
+        "textLeft": 552.984375,
+        "overlap": false
+      },
+      {
+        "letter": "H",
+        "visible": true,
+        "badgeRight": 526,
+        "textLeft": 552.984375,
+        "overlap": false
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "blocks": [
+      {
+        "letter": "R",
+        "visible": true,
+        "badgeRight": 510,
+        "textLeft": 494.328125,
+        "overlap": true
+      },
+      {
+        "letter": "I",
+        "visible": true,
+        "badgeRight": 510,
+        "textLeft": 494.328125,
+        "overlap": true
+      },
+      {
+        "letter": "C",
+        "visible": true,
+        "badgeRight": 510,
+        "textLeft": 494.328125,
+        "overlap": true
+      },
+      {
+        "letter": "H",
+        "visible": true,
+        "badgeRight": 510,
+        "textLeft": 494.328125,
+        "overlap": true
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "blocks": [
+      {
+        "letter": "R",
+        "visible": true,
+        "badgeRight": 430.796875,
+        "textLeft": 393.796875,
+        "overlap": true
+      },
+      {
+        "letter": "I",
+        "visible": true,
+        "badgeRight": 430.796875,
+        "textLeft": 393.796875,
+        "overlap": true
+      },
+      {
+        "letter": "C",
+        "visible": true,
+        "badgeRight": 430.796875,
+        "textLeft": 393.796875,
+        "overlap": true
+      },
+      {
+        "letter": "H",
+        "visible": true,
+        "badgeRight": 430.796875,
+        "textLeft": 393.796875,
+        "overlap": true
+      }
+    ]
+  },
+  {
+    "width": 900,
+    "blocks": [
+      {
+        "letter": "R",
+        "visible": true,
+        "badgeRight": 385.328125,
+        "textLeft": 348.328125,
+        "overlap": true
+      },
+      {
+        "letter": "I",
+        "visible": true,
+        "badgeRight": 385.328125,
+        "textLeft": 348.328125,
+        "overlap": true
+      },
+      {
+        "letter": "C",
+        "visible": true,
+        "badgeRight": 385.328125,
+        "textLeft": 348.328125,
+        "overlap": true
+      },
+      {
+        "letter": "H",
+        "visible": true,
+        "badgeRight": 385.328125,
+        "textLeft": 348.328125,
+        "overlap": true
+      }
+    ]
+  },
+  {
+    "width": 769,
+    "blocks": [
+      {
+        "letter": "R",
+        "visible": true,
+        "badgeRight": 337.296875,
+        "textLeft": 300.296875,
+        "overlap": true
+      },
+      {
+        "letter": "I",
+        "visible": true,
+        "badgeRight": 337.296875,
+        "textLeft": 300.296875,
+        "overlap": true
+      },
+      {
+        "letter": "C",
+        "visible": true,
+        "badgeRight": 337.296875,
+        "textLeft": 300.296875,
+        "overlap": true
+      },
+      {
+        "letter": "H",
+        "visible": true,
+        "badgeRight": 337.296875,
+        "textLeft": 300.296875,
+        "overlap": true
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "blocks": [
+      {
+        "letter": "R",
+        "visible": false,
+        "badgeRight": 0,
+        "textLeft": 93.796875,
+        "overlap": false
+      },
+      {
+        "letter": "I",
+        "visible": false,
+        "badgeRight": 0,
+        "textLeft": 93.796875,
+        "overlap": false
+      },
+      {
+        "letter": "C",
+        "visible": false,
+        "badgeRight": 0,
+        "textLeft": 93.796875,
+        "overlap": false
+      },
+      {
+        "letter": "H",
+        "visible": false,
+        "badgeRight": 0,
+        "textLeft": 93.796875,
+        "overlap": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "blocks": [
+      {
+        "letter": "R",
+        "visible": false,
+        "badgeRight": 0,
+        "textLeft": 54,
+        "overlap": false
+      },
+      {
+        "letter": "I",
+        "visible": false,
+        "badgeRight": 0,
+        "textLeft": 54,
+        "overlap": false
+      },
+      {
+        "letter": "C",
+        "visible": false,
+        "badgeRight": 0,
+        "textLeft": 54,
+        "overlap": false
+      },
+      {
+        "letter": "H",
+        "visible": false,
+        "badgeRight": 0,
+        "textLeft": 54,
+        "overlap": false
+      }
+    ]
+  }
+]

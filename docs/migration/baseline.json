@@ -1,0 +1,670 @@
+{
+  "date": "2026-12-09T12:07:36.486Z",
+  "browser": "159.0.8154.6",
+  "dpr": 1,
+  "gpu": "disabled",
+  "externalEmbeds": "blank network response and white screenshot mask in test only; dimensions and src checked separately",
+  "results": [
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        3117
+      ],
+      "path": "evidence/homepage/1440x900/original.png"
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        3188
+      ],
+      "path": "evidence/homepage/1280x800/original.png"
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        4555
+      ],
+      "path": "evidence/homepage/768x1024/original.png"
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        6309
+      ],
+      "path": "evidence/homepage/390x844/original.png"
+    },
+    {
+      "page": "homepage",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        6415
+      ],
+      "path": "evidence/homepage/375x812/original.png"
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        3509
+      ],
+      "path": "evidence/water-damage/1440x900/original.png"
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        3508
+      ],
+      "path": "evidence/water-damage/1280x800/original.png"
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        7167
+      ],
+      "path": "evidence/water-damage/768x1024/original.png"
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        6541
+      ],
+      "path": "evidence/water-damage/390x844/original.png"
+    },
+    {
+      "page": "water-damage",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        6551
+      ],
+      "path": "evidence/water-damage/375x812/original.png"
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        3509
+      ],
+      "path": "evidence/fire-damage/1440x900/original.png"
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        3508
+      ],
+      "path": "evidence/fire-damage/1280x800/original.png"
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        7249
+      ],
+      "path": "evidence/fire-damage/768x1024/original.png"
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        6682
+      ],
+      "path": "evidence/fire-damage/390x844/original.png"
+    },
+    {
+      "page": "fire-damage",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        6663
+      ],
+      "path": "evidence/fire-damage/375x812/original.png"
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        3559
+      ],
+      "path": "evidence/mold-removal/1440x900/original.png"
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        3536
+      ],
+      "path": "evidence/mold-removal/1280x800/original.png"
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        7277
+      ],
+      "path": "evidence/mold-removal/768x1024/original.png"
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        6818
+      ],
+      "path": "evidence/mold-removal/390x844/original.png"
+    },
+    {
+      "page": "mold-removal",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        6748
+      ],
+      "path": "evidence/mold-removal/375x812/original.png"
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        3543
+      ],
+      "path": "evidence/full-restoration/1440x900/original.png"
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        3496
+      ],
+      "path": "evidence/full-restoration/1280x800/original.png"
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        7201
+      ],
+      "path": "evidence/full-restoration/768x1024/original.png"
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        6686
+      ],
+      "path": "evidence/full-restoration/390x844/original.png"
+    },
+    {
+      "page": "full-restoration",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        6820
+      ],
+      "path": "evidence/full-restoration/375x812/original.png"
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        3420
+      ],
+      "path": "evidence/about/1440x900/original.png"
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        3406
+      ],
+      "path": "evidence/about/1280x800/original.png"
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        3970
+      ],
+      "path": "evidence/about/768x1024/original.png"
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        5192
+      ],
+      "path": "evidence/about/390x844/original.png"
+    },
+    {
+      "page": "about",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        5331
+      ],
+      "path": "evidence/about/375x812/original.png"
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        2254
+      ],
+      "path": "evidence/customer-testimonials/1440x900/original.png"
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        2350
+      ],
+      "path": "evidence/customer-testimonials/1280x800/original.png"
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        2589
+      ],
+      "path": "evidence/customer-testimonials/768x1024/original.png"
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        4171
+      ],
+      "path": "evidence/customer-testimonials/390x844/original.png"
+    },
+    {
+      "page": "customer-testimonials",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        4296
+      ],
+      "path": "evidence/customer-testimonials/375x812/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        2983
+      ],
+      "path": "evidence/contact/1440x900/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        3022
+      ],
+      "path": "evidence/contact/1280x800/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        4050
+      ],
+      "path": "evidence/contact/768x1024/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        5119
+      ],
+      "path": "evidence/contact/390x844/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        5246
+      ],
+      "path": "evidence/contact/375x812/original.png"
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        1553
+      ],
+      "path": "evidence/request-service/1440x900/original.png"
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        1576
+      ],
+      "path": "evidence/request-service/1280x800/original.png"
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        1854
+      ],
+      "path": "evidence/request-service/768x1024/original.png"
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        2526
+      ],
+      "path": "evidence/request-service/390x844/original.png"
+    },
+    {
+      "page": "request-service",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        2568
+      ],
+      "path": "evidence/request-service/375x812/original.png"
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        1226
+      ],
+      "path": "evidence/request-service-step2/1440x900/original.png"
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        1249
+      ],
+      "path": "evidence/request-service-step2/1280x800/original.png"
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        1347
+      ],
+      "path": "evidence/request-service-step2/768x1024/original.png"
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        1781
+      ],
+      "path": "evidence/request-service-step2/390x844/original.png"
+    },
+    {
+      "page": "request-service-step2",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        1781
+      ],
+      "path": "evidence/request-service-step2/375x812/original.png"
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dimensions": [
+        1440,
+        1741
+      ],
+      "path": "evidence/request-service-complete/1440x900/original.png"
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dimensions": [
+        1280,
+        1763
+      ],
+      "path": "evidence/request-service-complete/1280x800/original.png"
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "dimensions": [
+        768,
+        2264
+      ],
+      "path": "evidence/request-service-complete/768x1024/original.png"
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dimensions": [
+        390,
+        2841
+      ],
+      "path": "evidence/request-service-complete/390x844/original.png"
+    },
+    {
+      "page": "request-service-complete",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "dimensions": [
+        375,
+        2833
+      ],
+      "path": "evidence/request-service-complete/375x812/original.png"
+    }
+  ],
+  "errors": []
+}

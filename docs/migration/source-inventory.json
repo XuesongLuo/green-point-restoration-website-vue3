@@ -1,0 +1,536 @@
+{
+  "repository": "https://github.com/XuesongLuo/green-point-restoration-website",
+  "commit": "7485360bc001b4245a6c744a2fecef57e90b043f",
+  "files": [
+    {
+      "path": "about copy.html",
+      "bytes": 16687,
+      "sha256": "50ed6e8e9b4c1c2bed7df857688f66cac9cc93fd3384dfddda011164b31d4b9b"
+    },
+    {
+      "path": "about.html",
+      "bytes": 16959,
+      "sha256": "9a5210ba110925af93905d9aaf257f3f9245412eb379895ab3228f4ef8259e60"
+    },
+    {
+      "path": "contact.html",
+      "bytes": 25963,
+      "sha256": "ccab06731e2a0798d9d2e52bc676b0ceba9036ec397d95bf37197241e82f3f04"
+    },
+    {
+      "path": "css/about.css",
+      "bytes": 7369,
+      "sha256": "af006a01d7db2b4253cae657cd3a7896ba9c0a48b97c9bae6836157914d5da36",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "css/contact.css",
+      "bytes": 8657,
+      "sha256": "614986b1be79c73342078a71f71f7613751a086255cc6df80f905772c9034426",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "css/homepage.css",
+      "bytes": 32926,
+      "sha256": "f7fc02ff8b7ce0294e55a4f39ee2e86f340533b26a80212a903e2923c600d5f8",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "css/request-service.css",
+      "bytes": 11467,
+      "sha256": "c25a181a343a296b1ed4b9e0f367f3d706d5d028385fb26b79a6ed102f0790ba",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "css/service-details.css",
+      "bytes": 6381,
+      "sha256": "188968279043de8f4ce9718419f7b37a205788500e10aa582de920a3bfb36092",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "css/testimonials.css",
+      "bytes": 4012,
+      "sha256": "f64f62f4b604a63f2deb9e68cba558e48fbc945ce1e7a05f12b03380d336c090",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "customer-testimonials.html",
+      "bytes": 14525,
+      "sha256": "e47e741ce4df4521e6289fd77e09ee0c5f024af1c79c50940f364ed52d9b1e48"
+    },
+    {
+      "path": "fire-damage.html",
+      "bytes": 18087,
+      "sha256": "6970edae224248ad0029e2f4abf40b412b0ec077c11722d487a5b3dc9d3f42d0"
+    },
+    {
+      "path": "full-restoration.html",
+      "bytes": 15516,
+      "sha256": "d74d3c0e3877e3d72daa44b7183217f84c893ebd93f2234005e0f6434f06c63b"
+    },
+    {
+      "path": "homepage.html",
+      "bytes": 19524,
+      "sha256": "9a9c92940df4af89ac7e7093660f9e810ad0b94801c8bed0d9342486ff2bfedf"
+    },
+    {
+      "path": "images/71764395924_.pic_hd.jpg",
+      "bytes": 61819,
+      "sha256": "e453f27fa572ea424245d91f71cd04b10df63ac9dab2724548727ad56da46490",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/about/about-hero.jpg",
+      "bytes": 1265541,
+      "sha256": "5ad83665b6b6cb1a67f0bfaaec5c04832db74f5aeb019c71dbd77bbc6e846964",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/about/customer.jpg",
+      "bytes": 50414,
+      "sha256": "3a2cd90786da90bdb282f5dda37401e6170f98a99f1c4e12ad628bf50ea8afcf",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/about/integrity.jpg",
+      "bytes": 394588,
+      "sha256": "9e67f8e9dd9c0a0bd5d48c192930669333aa05a8874e2a8fad608366231222c7",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/about/joy.jpg",
+      "bytes": 59760,
+      "sha256": "6b314132fb38e8841b2be89342a3cc1297288ade9ad44655cd4d207725c6809b",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/about/respect.jpg",
+      "bytes": 44342,
+      "sha256": "dc9ce211a78ca6e7de8fcde5297930acaf84d1bff956ca946bc83cb5e7687c32",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/fire-damage-2.jpg",
+      "bytes": 39006,
+      "sha256": "35cc17dcc739921c8afdbd90004671b2fd7483bb89ca7b1d8e5eff30dea996c2",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/fire-hero.png",
+      "bytes": 179515,
+      "sha256": "fba655bbb9d802c759274771983af9eeffc7e4527f2f4f9eb970bc9437db9bfa",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/fire-matters.jpg",
+      "bytes": 144284,
+      "sha256": "17a5519f44e4a560eadd495cfce5c4027da95a0276568495c5e12f796c5ced25",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/step1.jpg",
+      "bytes": 69024,
+      "sha256": "2ad913ab5c5b317b1cb54e4b47396b9bc76f3882f7ed1989cfbb1c5b5ac38c83",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/step2.jpg",
+      "bytes": 298424,
+      "sha256": "3bdf79d7bf1736d7c6f7c79b9b6690d3012029d6423913f119480aa6949f0d2e",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/step3.jpg",
+      "bytes": 175876,
+      "sha256": "bef6eb57b0ca71d4b73db4a8da730cfbe69121385e70dcce4073375a72608340",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/step4.jpg",
+      "bytes": 22460,
+      "sha256": "d19b4b2799e5382a54a4c36ceddf5609364a43be74cae66b67c01f3abe8076f5",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/step5.jpg",
+      "bytes": 86212,
+      "sha256": "ac48d5516f63645b5f1fbf5964fc2dad95017cdab1d7326b7379196488f755da",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/fire/step6.jpg",
+      "bytes": 66814,
+      "sha256": "8d413fb04727bf406a035e74c0d57cc63913e99c17e70a1bd1fdd2024aea46a8",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/facebook-icon-orgin.svg",
+      "bytes": 680,
+      "sha256": "9e364b90014570d0c155ff14616367b2dfc51119b167d4a060bd9bbfc9da3f74",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/facebook-icon.svg",
+      "bytes": 1118,
+      "sha256": "9e239376ab3d869a4abd0cfe90e3dcbf0aa20eaf473cf8ae782a00a9dd1a42ab",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/facebook-y-icon.svg",
+      "bytes": 2312,
+      "sha256": "17b6aee1a3d427e9954beb7df4e96be8955be809cdcea17b4b08601c382228bb",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/instagram-icon-origin.svg",
+      "bytes": 3416,
+      "sha256": "2dc31e42720bafc41c303f00cb3b904e3c81643c937907450913148cec1127d6",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/instagram-icon.svg",
+      "bytes": 1473,
+      "sha256": "d54fbb778d61be4826be7a6c689a23a8185af0b69b9699d535830f3c8d7698dc",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/instagram-y-icon.svg",
+      "bytes": 5173,
+      "sha256": "13a75bdd0817f46fe4cb8b9b54d328ff25f7fa0ecf1ed708c90373adef4063aa",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/linkedin-icon.svg",
+      "bytes": 850,
+      "sha256": "5cc7b3a0f6e06802b89f95b782c8e63ae2b8083163c6006087fdf828555c1bfb",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/linkedin-y-icon.svg",
+      "bytes": 3378,
+      "sha256": "5075ed6ae75c58100ee0064c46c7142d63b5a2d128e4a4c2d0e5d74f141f5561",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/twitter-y-icon.svg",
+      "bytes": 5155,
+      "sha256": "d04538df4bd4a83e20ee1666e80f2ad69cd49d797e1bd0ab8984d90fb5509a65",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/footer/youtube-y-icon.svg",
+      "bytes": 2360,
+      "sha256": "a3398a47cb04e03898feb69559b72715f28c58f1e64ab97e59f2e4b206b6934a",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/full/full-hero.jpg",
+      "bytes": 182214,
+      "sha256": "88d6817d55580059326a892252518805eb09d1553780f4fddebe10a264803297",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/full/full-matters.jpg",
+      "bytes": 79976,
+      "sha256": "944bcbb532af586a3bc94fc56703048da6fc04bc5d0c5cd040e1da7ed5c93e04",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/full/step1.jpg",
+      "bytes": 23328,
+      "sha256": "1704aa1c02183a0ab8752f38f48cfd418f33a379a5e43773f85e134accf9c264",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/full/step2.jpg",
+      "bytes": 150892,
+      "sha256": "a0ab2ce3bfc36e1e102901f8ae1651469a82c90721d52eed0affa1b2c39c4807",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/full/step3.jpg",
+      "bytes": 83729,
+      "sha256": "73dac827f69879136bd762e9ae446d9d47537ec9e571029327a086b6ae8aeb2a",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/full/step4.jpg",
+      "bytes": 216971,
+      "sha256": "4154fa43361da5a26e49ecaab4572ddc1241f12e9b3c0d3076a086db05fc0720",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/full/step5.jpg",
+      "bytes": 151953,
+      "sha256": "6e659f32a73564f26323b5004d45714cfc271accce58dbcef00767483a1776d5",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/full/step6.jpg",
+      "bytes": 348219,
+      "sha256": "f0729b22aa08a6c838976ede7cffbfc8f92b0cd5d2c1fef3e78118034c82ee0d",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo 2.svg",
+      "bytes": 945978,
+      "sha256": "f9a3df16ff0b7cecf109bc21f121f36e51082eaf77ff0e04a117396d0792cd57",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo-footer-origin.png",
+      "bytes": 44060,
+      "sha256": "71ba7f5c0ea9a03277fc6d22a386b03c1cb521f3105883a7377f640c0c75298d",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo-footer.png",
+      "bytes": 82235,
+      "sha256": "0d2ad504396db01f9b2eea6848736d5aa1199f8afce3f4e2030f5cd4fcc92996",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo-origin.png",
+      "bytes": 77207,
+      "sha256": "36878515820ddd3261d92500135331481f886bc3ba4a98006e73670ff578f1f9",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo1.png",
+      "bytes": 112367,
+      "sha256": "24e3630ce372d1416324225d705241cf029c1d3e5663d876d05c5784867b83cc",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo1.svg",
+      "bytes": 946054,
+      "sha256": "d5c935c923b0ba6b038cd0f4cfe7240274d082506c85ecafc7c5f5010faa1f1c",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo11.png",
+      "bytes": 150388,
+      "sha256": "d7653961c96d0bb1d1e223a5761a28d8534d6ccdf8c14c4c3354f0f11381c888",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo22.png",
+      "bytes": 168709,
+      "sha256": "8214f5ab2236559f24f9d04ca3c578d42cc18d9f6520ae665ada26f824822a48",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-logo3.png",
+      "bytes": 1521885,
+      "sha256": "d9c873b84b04090b76a605de39aecfa67a39e656c6a13b9e4e0f6f6c9822c0f0",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/GP-Logo3.svg",
+      "bytes": 946054,
+      "sha256": "309e658839fa87ad56310d35949965c7303f84333afdc62d48f014b20cac58f6",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/home/fire.jpg",
+      "bytes": 142700,
+      "sha256": "5eb09754c9c21745c7ad6f338b97233fe2836d7906e5e97c57b7ae593989197c",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/home/hero-image.jpg",
+      "bytes": 88278,
+      "sha256": "398f74dd6f32a6f06b3969a771729bc9efd4e4babaccc0d980b42f7a3cf131de",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/home/mold.jpg",
+      "bytes": 44717,
+      "sha256": "bd9b770cee010bfb9c1e539e345b8b5c02cd0386ae3988e8614e03eddecfea1f",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/home/rebuild.jpg",
+      "bytes": 151357,
+      "sha256": "750309a07ba9b2c4e72bd098bdb977e41cbcf8dafdb6cb735151642e8cbb7ad1",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/home/water.jpg",
+      "bytes": 32143,
+      "sha256": "78e538c408277de6b766ad2f820b0868bb760f36d88b444559e89404ef72237f",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/home/why-choose-us.jpg",
+      "bytes": 157750,
+      "sha256": "d8a799f038dca276ef5b0dfe2a0e92a43905db79ec3dbdc2d46c985e12982866",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/mold-hero.jpg",
+      "bytes": 18524,
+      "sha256": "f6a0316ebeb7c013b0d544331dff4b61b960d7591698de4c0fcee48c21aec003",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/mold-matters.jpg",
+      "bytes": 19396,
+      "sha256": "8c8cb9b7ee17dcf4e630ffae0f2c7fdb07818c07ff5205b3f9e9d702682b53c0",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/Mold-Removal-2.jpg",
+      "bytes": 114995,
+      "sha256": "0a917ea941bd4de19a44466ce372bff65134b1538ebec4018731830d3315fb88",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/step1.jpg",
+      "bytes": 626783,
+      "sha256": "d193f7e4bf851d672c7562300586b26d3a51fcc5f581775869a510681ee74977",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/step2.jpg",
+      "bytes": 26924,
+      "sha256": "f51e41ad71c5a063e5d1cb599f9728368b7ab973b86603a4c8394a8f9a1a3541",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/step3.jpg",
+      "bytes": 39273,
+      "sha256": "7bd903af444fd04802bd2d74cce06635c9a0142014d9cfc20df6aed3c7c72739",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/step4.jpg",
+      "bytes": 275314,
+      "sha256": "2641249b85d6cd2ddeaf6acaaba470d22688a69d9dda2808eb1d767f732afca8",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/step5.jpg",
+      "bytes": 129011,
+      "sha256": "f7a146ee88c53ca8b118611ee740dcbd54f83ccbaec66070bdeea661a3470ae3",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/mold/step6.jpg",
+      "bytes": 84122,
+      "sha256": "2f255e7841f051510608184f135d719a1d61bbdd6343a15089b753219a3da606",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/request-service-tech.jpg",
+      "bytes": 63264,
+      "sha256": "971858e09303a1c982e05493aaac5f74923781cb865313521d2c4691d92dcc3c",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/step1.jpg",
+      "bytes": 132389,
+      "sha256": "aa6d822a6fcaccf5f2f9ad76df689e23b94af4939e1249f98bfbee0d5b36a1ca",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/step2.jpg",
+      "bytes": 60904,
+      "sha256": "2bc3c6d069f7ae63700d85837042c943487ef083d7f17b9a8173d1454c139a86",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/step3.jpg",
+      "bytes": 66163,
+      "sha256": "5a06c76a427b794bfaec0f97c4883ee087d6216f9725e62a00df7f9ef8a4420e",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/step4.jpg",
+      "bytes": 124330,
+      "sha256": "ac2cf256c248e155fa07cc7d7cc907b1bb36f46ef5f0579a92a73eacc26a8d06",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/step5.jpg",
+      "bytes": 142758,
+      "sha256": "f4580295d548186bdd838e65b0326f59f369711a877ad62b40bb9337651682bf",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/step6.jpg",
+      "bytes": 379715,
+      "sha256": "b7437626cb7cdc3373fdaca05010280b1f8d7dc7198477039b15c2a695c1711e",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/water-damage-1.jpg",
+      "bytes": 71700,
+      "sha256": "3172f566c82d4e96bd1e624e1f13569657d15f361fea0380485cab7f01440e53",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/water-hero.jpg",
+      "bytes": 320134,
+      "sha256": "c787c0b1247fa2c476ccec187d3260f8e2d0b05d4fc1aae988c5987e28d5f24b",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/water-matters -origin.jpg",
+      "bytes": 103750,
+      "sha256": "891fad6a6d1e04d8523d22a8f7076e70f7e3402052e659c4e9f21aba37dbbd64",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "images/water/water-matters.jpg",
+      "bytes": 102549,
+      "sha256": "d90a38d0670ab2650faac34bef480d10fc2ebaa240c0afae47d457989035d67e",
+      "copiedUnchanged": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 123,
+      "sha256": "5698a1615664a1f839a22c40a72b5dac1ee98f1865e2162705cbe9e724cfc814"
+    },
+    {
+      "path": "js/nav.js",
+      "bytes": 3804,
+      "sha256": "fe8f2d4610b3ab25de75fe8b3574bf970571f71ad4513332233cb059f6973951"
+    },
+    {
+      "path": "js/request-service.js",
+      "bytes": 6692,
+      "sha256": "0df4b38dd69c676ccfb500d9bccd95fa11e781607e46865f67cdec2bae856aea"
+    },
+    {
+      "path": "js/reviews.js",
+      "bytes": 876,
+      "sha256": "0b4564048eb356710e90e65c4ce6df1ff2f242e53749f509cc84bb4efe7e442a"
+    },
+    {
+      "path": "mold-removal.html",
+      "bytes": 15422,
+      "sha256": "b576f608e3965f4669f08cebd172b905c4c691d1f6d13913c25f9b4f696bcd75"
+    },
+    {
+      "path": "request-service-complete.html",
+      "bytes": 12182,
+      "sha256": "8cccde7a64f7de46a29563f071173a9f1d647dd34cdaa277d4636559628ac2c3"
+    },
+    {
+      "path": "request-service-step2.html",
+      "bytes": 11129,
+      "sha256": "4c0ace982cd616e992ba3b8401f0753f067ad69ce9adbd3028a3148548f58c9d"
+    },
+    {
+      "path": "request-service.html",
+      "bytes": 14312,
+      "sha256": "85545f46899e5483d45295aec00321cddf8e5ae361364aa893325e1af2983cea"
+    },
+    {
+      "path": "water-damage.html",
+      "bytes": 15352,
+      "sha256": "0f88ae51d9a544dd8daa2faee20cf1eda52ffba4405ced019436ac4c19d64d59"
+    }
+  ]
+}

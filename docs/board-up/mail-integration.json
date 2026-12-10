@@ -1,0 +1,17 @@
+{
+  "testedAt": "2026-12-09T13:25:19.452Z",
+  "localOnly": true,
+  "realEmailSent": false,
+  "checks": [
+    "configuration readiness",
+    "cross-origin rejection",
+    "required fields",
+    "honeypot",
+    "phone validation",
+    "SMTP failure preserves input and does not claim success",
+    "browser form sends all four fields",
+    "single local email",
+    "rate limit",
+    "no SMTP password in HTML"
+  ]
+}

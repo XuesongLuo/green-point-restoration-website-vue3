@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09T12:41:43.459Z",
+  "reference": "original HTML plus user-approved alignment CSS",
+  "browser": "159.0.8154.6",
+  "dpr": 1,
+  "gpu": "disabled",
+  "externalEmbeds": "blank network response and white screenshot mask in test only; dimensions and src checked separately",
+  "results": [
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "path": "docs/alignment-fixes/evidence/contact/1440x900/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "path": "docs/alignment-fixes/evidence/contact/1280x800/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "path": "docs/alignment-fixes/evidence/contact/768x1024/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "path": "docs/alignment-fixes/evidence/contact/390x844/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "path": "docs/alignment-fixes/evidence/contact/375x812/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1100,
+        "height": 900
+      },
+      "path": "docs/alignment-fixes/evidence/contact/1100x900/original.png"
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 721,
+        "height": 900
+      },
+      "path": "docs/alignment-fixes/evidence/contact/721x900/original.png"
+    }
+  ],
+  "errors": []
+}

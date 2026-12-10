@@ -1,0 +1,18 @@
+[
+  {
+    "selector": ".reviews-link",
+    "ratio": 9.650540544191912
+  },
+  {
+    "selector": ".cta-btn",
+    "ratio": 6.106648611508946
+  },
+  {
+    "selector": ".footer-newsletter button",
+    "ratio": 10.160434328038816
+  },
+  {
+    "selector": ".footer-newsletter input",
+    "ratio": 8.327283563354548
+  }
+]

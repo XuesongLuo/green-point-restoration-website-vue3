@@ -1,0 +1,280 @@
+[
+  {
+    "name": "servpro",
+    "title": "Commercial & Residential Restoration Services Near You | SERVPRO",
+    "url": "https://www.servpro.com/",
+    "colors": [
+      [
+        "rgb(43, 59, 72)",
+        122
+      ],
+      [
+        "rgb(255, 255, 255)",
+        11
+      ],
+      [
+        "rgb(255, 102, 0)",
+        9
+      ],
+      [
+        "rgb(53, 53, 53)",
+        3
+      ],
+      [
+        "rgb(62, 62, 62)",
+        3
+      ],
+      [
+        "rgb(46, 46, 46)",
+        2
+      ]
+    ],
+    "actions": [
+      {
+        "text": "Own a Franchise",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Search",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Residential",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Water Damage",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Fire Damage",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Mold",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Storm/Disaster",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Construction",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Biohazard",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "General Cleaning",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Specialty Cleaning",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Commercial",
+        "color": "rgb(62, 62, 62)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Large Loss",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Ready Plan",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Industries Served",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Water Damage",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Fire Damage",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Mold",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Storm/Disaster",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Construction",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Biohazard",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "General Cleaning",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Specialty Cleaning",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Resources",
+        "color": "rgb(62, 62, 62)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Find a Location",
+        "color": "rgb(62, 62, 62)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "(855) 995-3489",
+        "color": "rgb(255, 102, 0)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Loading...Update/change location",
+        "color": "rgb(46, 46, 46)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "(855) 995-3489We’re Here to Help® 24/7",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "<picture><source type=\"image/avif\" srcSet=\"/dcs-images/v3/assets/",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "<picture><source type=\"image/avif\" srcSet=\"/dcs-images/v3/assets/",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "<picture><source type=\"image/avif\" srcSet=\"/dcs-images/v3/assets/",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "<picture><source type=\"image/avif\" srcSet=\"/dcs-images/v3/assets/",
+        "color": "rgb(43, 59, 72)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ]
+  },
+  {
+    "name": "servicemaster",
+    "title": "ERROR: The request could not be satisfied",
+    "url": "https://servicemasterrestore.com/",
+    "colors": [
+      [
+        "rgb(0, 0, 0)",
+        2
+      ]
+    ],
+    "actions": []
+  },
+  {
+    "name": "puroclean",
+    "title": "Attention Required! | Cloudflare",
+    "url": "https://www.puroclean.com/",
+    "colors": [
+      [
+        "rgb(64, 64, 64)",
+        3
+      ],
+      [
+        "rgb(0, 81, 195)",
+        2
+      ],
+      [
+        "rgb(89, 89, 89)",
+        1
+      ]
+    ],
+    "actions": [
+      {
+        "text": "Click to reveal",
+        "color": "rgb(0, 81, 195)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "Cloudflare",
+        "color": "rgb(0, 81, 195)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ]
+  },
+  {
+    "name": "rainbow",
+    "title": "请稍候…",
+    "url": "https://rainbowrestores.com/",
+    "colors": [
+      [
+        "rgb(49, 49, 49)",
+        3
+      ],
+      [
+        "rgb(0, 0, 238)",
+        2
+      ]
+    ],
+    "actions": [
+      {
+        "text": "Cloudflare",
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "text": "隐私",
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ]
+  }
+]

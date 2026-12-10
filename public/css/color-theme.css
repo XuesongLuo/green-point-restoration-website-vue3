@@ -1,0 +1,159 @@
+/* Phase 1: readable text on photos. Original images and layout are retained. */
+.page-home .hero {
+  background-image:
+    linear-gradient(120deg, rgba(10, 18, 42, 0.72), rgba(10, 18, 42, 0.64)),
+    url('../images/home/hero-image.jpg');
+}
+
+#services .service-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(7, 14, 30, 0.65) 0%,
+    rgba(7, 14, 30, 0.72) 55%,
+    rgba(7, 14, 30, 0.88) 100%
+  );
+}
+
+#services .service-desc,
+#services .service-link {
+  color: #ffffff;
+  opacity: 1;
+}
+
+/* Phase 2: brand roles. Red is reserved for primary actions and status meaning. */
+:root {
+  --brand-blue: #2a3890;
+  --brand-red: #bf1e2d;
+  --ink: #1f2937;
+  --muted: #475569;
+  --bg: #f6f7f9;
+  --footer-bg: #172554;
+  --footer-bottom-bg: #111c42;
+}
+
+body {
+  color: var(--ink);
+}
+
+.breadcrumbs-inner a,
+.reviews-link,
+.review-toggle {
+  color: var(--brand-blue);
+}
+
+.section h2,
+.why-matters-text h2,
+.testimonials-hero-desc h2 {
+  color: var(--brand-blue);
+}
+
+.breadcrumbs-inner a:hover,
+.reviews-link:hover,
+.review-toggle:hover {
+  color: #172554;
+  text-decoration: underline;
+}
+
+.contact-hero-body p,
+.testimonial-text,
+.field input,
+.field textarea,
+.rs-field input,
+.rs-select-wrap select {
+  color: var(--ink);
+}
+
+.field-help,
+.rs-help,
+.testimonial-extra,
+.testimonial-meta,
+.rs-summary-footer {
+  color: var(--muted);
+}
+
+.cta-btn {
+  color: #ffffff;
+  background-color: var(--brand-red);
+}
+
+.cta-btn:hover {
+  color: #ffffff;
+  background-color: #a51f24;
+}
+
+/* Phase 3: one navy family for the footer, with a secondary subscribe action. */
+.site-footer {
+  background-color: var(--footer-bg);
+  color: #ffffff;
+}
+
+.footer-bottom {
+  background-color: var(--footer-bottom-bg);
+}
+
+.site-footer a:hover,
+.site-footer .footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-logo img,
+.footer-social .icon {
+  filter: brightness(0) invert(1);
+}
+
+.footer-newsletter button {
+  background-color: #ffffff;
+  color: var(--brand-blue);
+}
+
+.footer-newsletter button:hover {
+  background-color: #e2e8f0;
+  color: var(--brand-blue);
+}
+
+.footer-newsletter input {
+  border-color: #94a3b8;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.footer-newsletter input::placeholder {
+  color: #cbd5e1;
+  opacity: 1;
+}
+
+/* Phase 4: focus is blue; existing error reds and success greens are retained. */
+.field input:focus,
+.field textarea:focus,
+.rs-field input:focus,
+.rs-select-wrap select:focus {
+  border-color: var(--brand-blue);
+  box-shadow: 0 0 0 2px rgba(42, 56, 144, 0.18);
+  background-color: #ffffff;
+}
+
+.footer-newsletter input:focus {
+  border-color: #bfdbfe;
+  box-shadow: 0 0 0 2px rgba(191, 219, 254, 0.3);
+}
+
+input[type='checkbox'],
+input[type='radio'] {
+  accent-color: var(--brand-blue);
+}
+
+:where(a, button, summary, input[type='checkbox'], input[type='radio']):focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 3px;
+}
+
+.site-footer :where(a, button, summary):focus-visible,
+.page-home .hero a:focus-visible {
+  outline-color: #ffffff;
+}

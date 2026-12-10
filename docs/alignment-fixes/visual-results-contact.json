@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-09T12:41:51.455Z",
+  "reference": "original HTML plus user-approved alignment CSS",
+  "browser": "159.0.8154.6",
+  "dpr": 1,
+  "gpu": "disabled",
+  "externalEmbeds": "blank network response and white screenshot mask in test only; dimensions and src checked separately",
+  "results": [
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": [
+        1440,
+        2983
+      ],
+      "migrated": [
+        1440,
+        2983
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "original": [
+        1280,
+        3022
+      ],
+      "migrated": [
+        1280,
+        3022
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "original": [
+        768,
+        4050
+      ],
+      "migrated": [
+        768,
+        4050
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": [
+        390,
+        5119
+      ],
+      "migrated": [
+        390,
+        5119
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "original": [
+        375,
+        5246
+      ],
+      "migrated": [
+        375,
+        5246
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 1100,
+        "height": 900
+      },
+      "original": [
+        1100,
+        3297
+      ],
+      "migrated": [
+        1100,
+        3297
+      ],
+      "differentPixels": 0,
+      "nonAntialiasedPixels": 0
+    },
+    {
+      "page": "contact",
+      "viewport": {
+        "width": 721,
+        "height": 900
+      },
+      "original": [
+        721,
+        4065
+      ],
+      "migrated": [
+        721,
+        4065
+      ],
+      "differentPixels": 13,
+      "nonAntialiasedPixels": 0
+    }
+  ],
+  "errors": []
+}

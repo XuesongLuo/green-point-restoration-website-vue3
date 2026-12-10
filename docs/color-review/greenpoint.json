@@ -1,0 +1,163 @@
+{
+  "computed": {
+    ".dropdown-menu": [
+      {
+        "text": "Water Damage Fire & Smoke Damage Mold Removal Full Restoration",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(246, 247, 249)",
+        "fontSize": "16px",
+        "fontWeight": "400"
+      }
+    ],
+    ".dropdown-menu a": [
+      {
+        "text": "Water Damage",
+        "color": "rgb(42, 56, 144)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      {
+        "text": "Fire & Smoke Damage",
+        "color": "rgb(42, 56, 144)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      {
+        "text": "Mold Removal",
+        "color": "rgb(42, 56, 144)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      {
+        "text": "Full Restoration",
+        "color": "rgb(42, 56, 144)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      }
+    ],
+    ".phone-number": [
+      {
+        "text": "(714) 882-9008",
+        "color": "rgb(191, 30, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "28px",
+        "fontWeight": "900"
+      }
+    ],
+    ".phone-subtitle": [
+      {
+        "text": "24/7 Emergency Services",
+        "color": "rgb(191, 30, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      }
+    ],
+    ".cta-btn": [
+      {
+        "text": "Request Services",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(191, 30, 45)",
+        "fontSize": "18px",
+        "fontWeight": "400"
+      }
+    ],
+    ".service-link": [
+      {
+        "text": "Learn More →",
+        "color": "rgb(191, 30, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      {
+        "text": "Learn More →",
+        "color": "rgb(191, 30, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      {
+        "text": "Learn More →",
+        "color": "rgb(191, 30, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      {
+        "text": "Learn More →",
+        "color": "rgb(191, 30, 45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      }
+    ],
+    ".footer-newsletter button": [
+      {
+        "text": "Subscribe",
+        "color": "rgb(17, 17, 17)",
+        "background": "rgb(243, 156, 18)",
+        "fontSize": "13.3333px",
+        "fontWeight": "800"
+      }
+    ],
+    ".site-footer": [
+      {
+        "text": "(714) 882-9008 460 W Lambert Rd, Unit H, Brea, CA 92821    Servic",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(42, 56, 144)",
+        "fontSize": "16px",
+        "fontWeight": "400"
+      }
+    ],
+    ".footer-bottom": [
+      {
+        "text": "© 2025 Green Point Restoration Master. All rights reserved. Terms",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(11, 11, 11)",
+        "fontSize": "16px",
+        "fontWeight": "400"
+      }
+    ],
+    ".hero h1": [
+      {
+        "text": "Restoring Your Property, Restoring Your Life",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "48px",
+        "fontWeight": "700"
+      }
+    ],
+    ".hero p": [
+      {
+        "text": "Water, Fire, Mold, and Storm Damage Restoration Services",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "fontSize": "20px",
+        "fontWeight": "400"
+      }
+    ]
+  },
+  "contrasts": [
+    {
+      "label": "brand red on white",
+      "ratio": 6.106648611508946
+    },
+    {
+      "label": "brand blue on white",
+      "ratio": 10.160434328038816
+    },
+    {
+      "label": "white on dropdown",
+      "ratio": 1.0719326855029048
+    },
+    {
+      "label": "stars on white",
+      "ratio": 1.982300347324944
+    }
+  ]
+}
