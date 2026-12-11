@@ -32,10 +32,19 @@ export function boardUpMailAvailable(event: H3Event) {
 }
 
 const attempts = new Map<string, { count: number; expires: number }>()
+function pruneExpiredAttempts(now = Date.now()) {
+  for (const [key, value] of attempts) {
+    if (value.expires <= now) attempts.delete(key)
+  }
+}
+
+// Clean up idle entries even when no new submissions arrive.
+setInterval(pruneExpiredAttempts, 60_000).unref()
+
 export function limitBoardUpRequests(event: H3Event) {
   const now = Date.now()
   if (attempts.size >= 10_000) {
-    for (const [key, value] of attempts) if (value.expires <= now) attempts.delete(key)
+    pruneExpiredAttempts(now)
     if (attempts.size >= 10_000) throw createError({ statusCode: 429, statusMessage: 'Please call for assistance.' })
   }
   // Do not trust client-supplied forwarded IP headers.
