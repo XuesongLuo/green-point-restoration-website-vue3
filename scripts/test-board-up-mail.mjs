@@ -83,10 +83,11 @@ try {
   assert.equal(await page.locator('.bu-form-success').count(), 0, 'Failure never claims success')
   assert.equal(messages.length, 0)
   rejectMail = false
+  await page.locator('#bu-situation').fill('')
   await page.locator('.bu-submit').click()
   await page.locator('.bu-form-success').waitFor()
   assert.equal(messages.length, 1, 'Exactly one local email accepted')
-  for (const value of [sample.name, sample.address, sample.phone, sample.situation]) assert.ok(messages[0].includes(value))
+  for (const value of [sample.name, sample.address, sample.phone]) assert.ok(messages[0].includes(value))
   assert.equal((await post(sample)).status, 429, 'Rate limit blocks additional attempts')
   await mkdir('docs/board-up', { recursive: true })
   await writeFile('docs/board-up/mail-integration.json', JSON.stringify({

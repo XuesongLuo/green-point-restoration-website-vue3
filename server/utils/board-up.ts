@@ -69,7 +69,7 @@ export function validateBoardUpRequest(body: unknown): BoardUpRequest {
   const clean = {} as BoardUpRequest
   for (const [field, limit] of Object.entries(limits) as [keyof BoardUpRequest, number][]) {
     const value = values[field]
-    if (typeof value !== 'string' || !value.trim() || value.length > limit || /\x00/.test(value)) throw createError({ statusCode: 400, statusMessage: 'Please complete all required fields.' })
+    if (typeof value !== 'string' || (field !== 'situation' && !value.trim()) || value.length > limit || /\x00/.test(value)) throw createError({ statusCode: 400, statusMessage: 'Please complete all required fields.' })
     clean[field] = value.trim()
   }
   if (/[\r\n]/.test(clean.name) || !/^[\d\s()+.\-]+$/.test(clean.phone) || clean.phone.replace(/\D/g, '').length < 7 || clean.phone.replace(/\D/g, '').length > 15) {

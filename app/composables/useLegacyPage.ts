@@ -15,7 +15,7 @@ export function useLegacyPage(options: LegacyPageOptions) {
       ...[...options.styles, 'color-theme'].map((name, index) => ({
         key: `page-css-${index}`,
         rel: 'stylesheet' as const,
-        href: `/css/${name}.css${name === 'homepage' ? '?v=20261210-nav-gutter' : ''}`,
+        href: `/css/${name}.css${name === 'homepage' ? '?v=20261210-nav-gutter' : name === 'board-up' ? '?v=20261212-readable' : ''}`,
       })),
       ...(options.canonical ? [{ rel: 'canonical' as const, href: options.canonical }] : []),
     ],
