@@ -11,7 +11,13 @@ const optional = new Set(['apt', 'referral_source'])
 export default defineEventHandler(async event => {
   setHeader(event, 'Cache-Control', 'no-store')
   const origin = getHeader(event, 'origin')
-  if (origin && origin !== getRequestURL(event).origin) {
+  const trustIIS = process.env.GREENPOINT_IIS_PROXY === '1' && event.node.req.socket.remoteAddress === '127.0.0.1'
+  const publicHost = trustIIS ? getHeader(event, 'x-forwarded-host')?.toLowerCase() : undefined
+  const validOrigin = trustIIS
+    ? (publicHost === 'greenpointrestore.com' || publicHost === 'www.greenpointrestore.com')
+      && origin === 'https://' + publicHost
+    : origin === getRequestURL(event).origin
+  if (origin && !validOrigin) {
     throw createError({ statusCode: 403, statusMessage: 'Invalid request origin.' })
   }
   if (getHeader(event, 'content-type')?.split(';')[0]?.trim().toLowerCase() !== 'application/json') {

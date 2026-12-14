@@ -6,7 +6,8 @@ export default defineEventHandler(async event => {
   const origin = getHeader(event, 'origin')
   if (origin) {
     let valid = false
-    try { valid = new URL(origin).host === getRequestURL(event).host } catch { /* invalid origin */ }
+    const trustProxy = process.env.GREENPOINT_IIS_PROXY === '1' && event.node.req.socket.remoteAddress === '127.0.0.1'
+    try { valid = new URL(origin).host === getRequestURL(event, { xForwardedHost: trustProxy }).host } catch { /* invalid origin */ }
     if (!valid) throw createError({ statusCode: 403, statusMessage: 'Invalid request origin.' })
   }
   if (!getHeader(event, 'content-type')?.toLowerCase().startsWith('application/json')) throw createError({ statusCode: 415, statusMessage: 'JSON requests required.' })
