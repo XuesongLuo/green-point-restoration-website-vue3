@@ -51,19 +51,21 @@ async function submitRequest() {
             <p class="bu-eyebrow"><span aria-hidden="true"></span> 24/7 EMERGENCY SERVICES</p>
             <h1 id="bu-title">Emergency Board-Up</h1>
             <p class="bu-lead">We secure broken doors and windows.</p>
-      <section id="pricing" class="bu-pricing-preview" aria-labelledby="bu-pricing-title">
-        <div class="bu-pricing-preview-inner">
-          <div class="bu-pricing-heading"><h2 id="bu-pricing-title">Board-Up Pricing</h2><span>24/7 SERVICE</span></div>
-          <div class="bu-pricing-content">
-            <div v-if="boardUp.pricing.length" class="bu-price-list">
-              <article v-for="item in boardUp.pricing" :key="item.service" class="bu-price-item">
-                <h3>{{ item.service }}</h3><p class="bu-price">{{ item.price }} <span>{{ item.unit }}</span></p><p v-if="item.conditions">{{ item.conditions }}</p>
-              </article>
-            </div>
-            <template v-else><p class="bu-price-display">Call for pricing<span class="bu-price-dot" aria-hidden="true">.</span></p><p class="bu-pricing-intro">Call to ask about the price.</p><a :href="boardUp.telephone" class="bu-pricing-phone">{{ boardUp.phone }} <span aria-hidden="true">↗</span></a></template>
-          </div>
-        </div>
-      </section>
+            <a class="bu-rates-link" href="#pricing">View Santa Monica pricing ↓</a>
+            <section id="pricing" class="bu-pricing-preview" aria-labelledby="bu-pricing-title">
+              <h2 id="bu-pricing-title">Board-Up Pricing</h2>
+              <p class="bu-location">Santa Monica, CA</p>
+              <div v-for="group in boardUp.pricing" :key="group.title" class="bu-rate-group">
+                <h3 v-if="group.title">{{ group.title }}</h3>
+                <dl>
+                  <div v-for="item in group.items" :key="item.service" class="bu-price-item">
+                    <dt>{{ item.service }}</dt>
+                    <dd>{{ item.price }} <span>/ {{ item.unit }}</span></dd>
+                  </div>
+                </dl>
+              </div>
+              <p class="bu-rate-note">Contact us to confirm which rates apply to your project.</p>
+            </section>
             <p class="bu-desktop-phone">Need immediate help? <a :href="boardUp.telephone">Call {{ boardUp.phone }}</a></p>
           </div>
           <div id="request-service" class="bu-form-card" aria-labelledby="bu-request-title">

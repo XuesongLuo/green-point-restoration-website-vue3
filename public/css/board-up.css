@@ -34,13 +34,6 @@
 .bu-service-card p { font-size: 15px; line-height: 1.7; color: var(--muted); }
 .bu-pricing-section { background: #f6f7f9; border-block: 1px solid #e2e8f0; }
 .bu-pricing-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; align-items: start; }
-.bu-pricing-intro { font-size: 19px; line-height: 1.7; }
-.bu-pricing-phone { display: inline-block; margin-top: 14px; color: var(--brand-red); font-size: 22px; font-weight: 800; text-decoration: none; }
-.bu-price-list { display: grid; gap: 20px; }
-.bu-price-item { border-bottom: 1px solid #cbd5e1; padding-bottom: 20px; }
-.bu-price-item h3 { color: var(--brand-blue); font-size: 18px; }
-.bu-price { font-size: 24px; font-weight: 800; margin-block: 8px; }
-.bu-price span { font-size: 15px; font-weight: 400; }
 .bu-request-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 72px; }
 .bu-request-copy > p:not(.bu-section-label) { color: var(--muted); line-height: 1.8; margin-top: 18px; }
 .bu-request-copy .bu-immediate-note { padding-top: 20px; }
@@ -95,7 +88,6 @@
   .bu-section h2 { font-size: 28px; }
   .bu-services-grid, .bu-pricing-grid, .bu-request-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .bu-service-number { margin-bottom: 12px; }
-  .bu-pricing-intro { font-size: 17px; }
   .bu-request-copy .bu-immediate-note { padding-top: 0; }
   .bu-form-card { padding: 20px 16px; }
   .bu-submit { padding-inline: 8px; font-size: 14px; }
@@ -111,7 +103,7 @@
 .bu-hero { padding: 48px 0; }
 .bu-hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 64px; align-items: start; }
 .bu-hero-copy { padding-top: 40px; }
-.bu-hero h1 { font-size: clamp(36px, 4vw, 54px); }
+.bu-hero h1 { font-size: clamp(36px, 4vw, 54px); text-wrap: balance; }
 .bu-desktop-phone { margin-top: 26px; color: var(--muted); font-size: 15px; }
 .bu-desktop-phone a { display: block; color: var(--brand-red); font-weight: 700; text-decoration: none; margin-top: 5px; }
 .bu-form-card { background: #fff; padding: 28px; scroll-margin-top: 20px; }
@@ -153,28 +145,26 @@
 /* A compact rate spotlight above the request form. */
 .bu-pricing-preview { position: relative; overflow: hidden; margin-top: 22px; padding: 22px; border: 1px solid #263969; border-top: 4px solid var(--brand-red); border-radius: 14px; background: #172554; color: #fff; box-shadow: 0 10px 24px #17255418; }
 .bu-pricing-preview::after { content: ''; position: absolute; width: 160px; height: 160px; right: -85px; top: 35px; border: 24px solid #ffffff06; border-radius: 50%; pointer-events: none; }
-.bu-pricing-preview-inner { position: relative; z-index: 1; }
-.bu-pricing-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-.bu-pricing-heading h2 { color: #dbe4fb; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
-.bu-pricing-heading > span { font-size: 9px; letter-spacing: .05em; color: #e1e9ff; border: 1px solid #ffffff38; border-radius: 4px; padding: 3px 6px; white-space: nowrap; }
-.bu-price-display { font-size: clamp(29px, 3.3vw, 42px); font-weight: 800; line-height: 1.1; letter-spacing: -.035em; }
-.bu-price-dot { color: #ff8290; }
-.bu-pricing-preview .bu-pricing-intro { margin-top: 8px; font-size: 13px; line-height: 1.5; color: #cbd5ec; }
-.bu-pricing-preview .bu-pricing-phone { display: inline-flex; align-items: center; gap: 12px; color: #fff; margin-top: 12px; font-size: 15px; }
-.bu-pricing-preview .bu-pricing-phone span { color: #ffadb7; }
-.bu-pricing-preview .bu-price-list { gap: 16px; }
-.bu-pricing-preview .bu-price-item { padding-bottom: 16px; border-color: #ffffff26; }
-.bu-pricing-preview .bu-price-item:last-child { border-bottom: 0; padding-bottom: 0; }
-.bu-pricing-preview .bu-price-item h3 { color: #dbe4fb; font-size: 14px; font-weight: 400; }
-.bu-pricing-preview .bu-price { color: #fff; font-size: clamp(38px, 5vw, 54px); font-weight: 800; line-height: 1.1; letter-spacing: -.04em; margin-block: 8px; overflow-wrap: anywhere; }
-.bu-pricing-preview .bu-price span { display: inline-block; font-size: 14px; letter-spacing: 0; color: #cbd5ec; }
-.bu-pricing-preview .bu-price-item > p:last-child:not(.bu-price) { font-size: 13px; color: #cbd5ec; }
-.bu-pricing-preview a:focus-visible { outline-color: #fff; }
+.bu-pricing-preview h2 { font-size: 24px; line-height: 1.25; color: white; }
+.bu-location, .bu-rate-note { color: #cbd5ec; font-size: 16px; line-height: 1.5; }
+.bu-location { margin-top: 4px; margin-bottom: 18px; }
+.bu-rate-group + .bu-rate-group { margin-top: 12px; padding-top: 12px; border-top: 1px solid #ffffff38; }
+.bu-rate-group h3 { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #b7c9f4; margin-bottom: 6px; }
+.bu-rate-group dl, .bu-price-item dd { margin: 0; }
+.bu-price-item { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; font-size: 16px; line-height: 1.4; padding-block: 4px; }
+.bu-price-item dd { font-size: 22px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bu-price-item dd span { display: inline-block; min-width: 48px; font-size: 14px; font-weight: 400; color: #cbd5ec; }
+.bu-rate-note { margin-top: 14px; }
+.bu-rates-link { display: none; }
+@media (max-width: 900px) {
+  .bu-hero-copy { display: contents; }
+  .bu-hero h1, .bu-hero .bu-lead { margin: 0; }
+  .bu-rates-link { display: inline-flex; align-items: center; min-height: 44px; justify-self: start; color: var(--brand-blue); font-weight: 700; }
+  .bu-pricing-preview { order: 1; margin-top: 0; scroll-margin-top: 16px; }
+}
 @media (max-width: 640px) {
-  .bu-pricing-preview { margin-top: 14px; padding: 16px 18px; }
-  .bu-pricing-heading { margin-bottom: 9px; }
-  .bu-price-display { font-size: clamp(28px, 8.5vw, 34px); }
-  .bu-pricing-preview .bu-pricing-phone { margin-top: 8px; }
+  .bu-pricing-preview { padding: 18px 16px; }
+  .bu-price-item dd { font-size: 20px; }
 }
 
 /* Larger text and clear actions for older visitors. */
@@ -189,11 +179,6 @@
 .bu-form fieldset { gap: 18px; }
 .bu-form-consent { color: #505050; }
 .bu-submit { min-height: 52px; font-size: 18px; line-height: 1.4; }
-.bu-pricing-heading { flex-wrap: wrap; }
-.bu-pricing-heading h2 { font-size: 16px; letter-spacing: 0; text-transform: none; }
-.bu-pricing-heading > span { display: none; }
-.bu-pricing-preview .bu-pricing-intro, .bu-pricing-preview .bu-pricing-phone, .bu-pricing-preview .bu-price span, .bu-pricing-preview .bu-price-item h3, .bu-pricing-preview .bu-price-item > p:last-child:not(.bu-price) { font-size: 16px; line-height: 1.5; }
-.bu-pricing-preview .bu-pricing-phone { min-height: 48px; margin-top: 0; }
 .bu-eyebrow, .bu-section-label { font-size: 14px; letter-spacing: .025em; }
 @media (max-width: 640px) {
   .bu-header-inner { min-height: 72px; }
@@ -204,4 +189,4 @@
   .bu-form-card { padding: 20px 16px; }
 }
 
-@media (max-width: 640px) { .bu-hero-grid { gap: 14px; } .bu-form-heading { margin-bottom: 14px; } }
+@media (max-width: 640px) { .bu-hero-grid { gap: 6px; } .bu-form-notice { padding: 10px; margin-bottom: 12px; } .bu-pricing-preview { margin-top: 12px; } .bu-form-heading { margin-bottom: 14px; } }
