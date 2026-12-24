@@ -4,6 +4,7 @@ export default defineNuxtConfig({
   devtools: { enabled: false },
   vue: { compilerOptions: { whitespace: 'preserve' } },
   runtimeConfig: {
+    public: { openaiPixelId: 'AgdQCn25iw3G1bMtUU9CvE' },
     smtpHost: '',
     smtpPort: 587,
     smtpSecure: false,
