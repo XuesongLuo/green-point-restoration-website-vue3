@@ -70,7 +70,7 @@ export function useRequestService() {
     sending.value = true
     try {
       await $fetch('/api/site-request', { method: 'POST', body: { ...request.value, kind: 'service' } })
-      await navigateTo('/request-service-complete.html')
+      recordOpenAiLead(); await navigateTo('/request-service-complete.html')
     } catch {
       sendError.value = 'Your request could not be sent. Check your contact details, try again, or call (714) 882-9008.'
     } finally {

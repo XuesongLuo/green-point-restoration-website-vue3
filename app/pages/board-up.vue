@@ -23,7 +23,7 @@ async function submitRequest() {
   errorMessage.value = ''
   try {
     await $fetch('/api/board-up', { method: 'POST', body: { ...form } })
-    sent.value = true
+    recordOpenAiLead(); sent.value = true
     Object.assign(form, { name: '', address: '', phone: '', situation: '', website: '' })
   } catch {
     errorMessage.value = `Your request could not be sent. Please try again or call ${boardUp.phone}.`
