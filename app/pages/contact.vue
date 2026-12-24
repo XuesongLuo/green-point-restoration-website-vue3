@@ -14,7 +14,7 @@ async function sendContact(event: SubmitEvent) {
       method: 'POST',
       body: { ...Object.fromEntries(new FormData(form)), kind: 'contact' },
     })
-    form.reset()
+    recordOpenAiLead(); form.reset()
     contactSent.value = true
     contactStatus.value = 'Your message was sent.'
   } catch {
