@@ -15,7 +15,11 @@ useReviews()
         <div class="container hero-content">
             <h1>Restoring Your Property, Restoring Your Life</h1>
             <p>Water, Fire, Mold, and Storm Damage Restoration Services</p>
-            <NuxtLink to="/request-service.html" class="cta-btn">Request Services</NuxtLink>
+            <div class="hero-contact-actions" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center;">
+                <a href="tel:+17148829008" class="cta-btn">Call for Help</a>
+                <a href="mailto:greenpointrestore@gmail.com" class="cta-btn">Email for Help</a>
+                <NuxtLink to="/request-service.html" class="cta-btn">Request Services</NuxtLink>
+            </div>
         </div>
     </section>
 
