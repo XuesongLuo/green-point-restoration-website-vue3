@@ -1,0 +1,94 @@
+name: Website CI and production deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Validate and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      - name: Smoke test production build and contact links
+        shell: bash
+        run: |
+          set -euo pipefail
+          HOST=127.0.0.1 PORT=3100 node .output/server/index.mjs > website.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --show-error --retry 30 --retry-delay 2 --retry-connrefused http://127.0.0.1:3100/ -o homepage.html; then
+            cat website.log
+            exit 1
+          fi
+          grep -Fq 'tel:+17148829008' homepage.html
+          grep -Fq 'mailto:greenpointrestore@gmail.com' homepage.html
+
+  deploy:
+    name: Deploy to AWS Lightsail
+    needs: build
+    # Keep disabled until the server-side deployment routine and least-privilege
+    # AWS OIDC role have been installed and verified. Never deploy PR code.
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.PRODUCTION_DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    environment: production
+    concurrency:
+      group: website-production
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Check this commit is still the production branch head
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          test "$latest" = "$GITHUB_SHA"
+      - name: Authenticate to AWS with short-lived OIDC credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - name: Invoke approved server deployment routine
+        env:
+          INSTANCE_ID: ${{ vars.AWS_SSM_INSTANCE_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # This custom SSM document must validate the requested commit against
+          # main, build/install safely on Windows, health-check and roll back.
+          # Grant the OIDC role access only to this document and managed node.
+          command_id=$(aws ssm send-command \
+            --document-name GreenPointDeployWebsite \
+            --instance-ids "$INSTANCE_ID" \
+            --parameters "CommitSha=$GITHUB_SHA" \
+            --query 'Command.CommandId' --output text)
+          for attempt in $(seq 1 120); do
+            status=$(aws ssm get-command-invocation --command-id "$command_id" \
+              --instance-id "$INSTANCE_ID" --query Status --output text 2>/dev/null || true)
+            case "$status" in
+              Success) exit 0 ;;
+              Failed|Cancelled|Cancelling|TimedOut) echo "Deployment: $status"; exit 1 ;;
+            esac
+            sleep 10
+          done
+          echo 'Deployment did not finish in time.'
+          exit 1
