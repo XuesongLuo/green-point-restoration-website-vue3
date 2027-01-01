@@ -47,8 +47,34 @@ export default defineEventHandler(async event => {
   try { body = JSON.parse(Buffer.concat(chunks).toString('utf8')) } catch {
     throw createError({ statusCode: 400, statusMessage: 'Invalid request.' })
   }
-  if (body?.kind !== 'contact' && body?.kind !== 'service') {
+  if (body?.kind !== 'contact' && body?.kind !== 'service' && body?.kind !== 'callback') {
     throw createError({ statusCode: 400, statusMessage: 'Invalid request type.' })
+  }
+  if (body.kind === 'callback') {
+    const services = new Set([
+      'Water damage / flooding', 'Fire & smoke damage', 'Mold remediation',
+      'Emergency board-up', 'Reconstruction / rebuild', 'Other / not sure',
+    ])
+    const limits = { name: 120, zip: 5, phone: 40, email: 254, service: 100, details: 3000 }
+    const clean: Record<string, string> = {}
+    const invalid = () => createError({ statusCode: 400, statusMessage: 'Please check your callback request.' })
+    if (body.website !== undefined && body.website !== '') throw invalid()
+    for (const [key, limit] of Object.entries(limits)) {
+      const value = body[key] ?? ''
+      if (typeof value !== 'string' || value.length > limit || /\x00/.test(value)
+        || (key !== 'details' && /[\r\n]/.test(value))) throw invalid()
+      clean[key] = value.trim()
+    }
+    const { name = '', zip = '', phone = '', email = '', service = '', details = '' } = clean
+    if (!name || !/^\d{5}$/.test(zip) || !services.has(service) || (!phone && !email)
+      || (phone && (!/^[\d\s()+.\-]+$/.test(phone) || phone.replace(/\D/g, '').length < 7 || phone.replace(/\D/g, '').length > 15))
+      || (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) throw invalid()
+    await sendSiteMail(event, '[Restoration Callback] New Website Inquiry', [
+      `Name: ${name}`, `Property ZIP: ${zip}`, `Phone: ${phone || 'Not supplied'}`,
+      `Email: ${email || 'Not supplied'}`, `Type of damage: ${service}`,
+      'Optional details:', details, 'Source: Homepage callback form',
+    ])
+    return { ok: true }
   }
   const fields = body.kind === 'contact' ? contact : service
   const lines: string[] = []
