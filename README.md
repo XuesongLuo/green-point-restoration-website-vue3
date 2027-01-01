@@ -66,6 +66,8 @@ npm test
 - `tests/`、`scripts/`：关键流程与原站对照验证。
 - `docs/migration/`：资源基线、验证报告和本地截图证据。
 
-服务申请沿用 `gp_request_service` 会话缓存，当前没有真实提交或发信接口。
+服务申请沿用 `gp_request_service` 会话缓存；联系表单、服务申请及首页回电表单使用站内请求接口，SMTP 由服务器运行时配置。首页回电表单接受电话或邮箱，无需完整地址，只有邮件被接受后才记录广告线索。
+
+新版首页采用独立样式；原 HTML 首页的像素级对照不再代表新版设计。新首页运行 `node scripts/test-homepage-callback.mjs`（先构建并安装 Playwright Chromium），验证响应式布局、链接、邮件成功/失败和转换事件；测试 SMTP 本地模拟，不会向真实邮箱发送。
 
 项目显示名为 `GreenPointRestoration-Web`；npm 包名为 `green-point-restoration-web`。

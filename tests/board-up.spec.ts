@@ -60,8 +60,7 @@ test('board-up is usable at narrow mobile widths and across breakpoints', async 
 
 test('board-up can be reached from existing site navigation', async ({ page }) => {
   await page.goto('/homepage.html')
-  await page.locator('.nav-item-has-dropdown').hover()
-  await page.locator('.dropdown-menu').getByRole('link', { name: 'Emergency Board-Up' }).click()
+  await page.locator('#services').getByRole('link', { name: 'Emergency Board-Up' }).click()
   await expect(page).toHaveURL(/\/board-up$/)
   await page.locator('.bu-brand').click()
   await expect(page).toHaveURL('http://127.0.0.1:4173/')
